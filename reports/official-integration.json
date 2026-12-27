@@ -1,0 +1,1151 @@
+{
+  "generatedAt": "2026-12-22T13:02:00.400Z",
+  "kind": "integration-only-test-double",
+  "scope": "Unmodified official execution core, shared fixed STP, browser DOM adapter and constrained script toolset. Local variant changes only status update. Excludes STP generation, mobile environment, vision and grounding models. Not full original benchmark reproduction.",
+  "model": null,
+  "parameters": {
+    "temperature": 0,
+    "maxOutputTokens": 2048,
+    "thinking": "provider default",
+    "counts": [
+      6
+    ],
+    "repeats": 1,
+    "maxCalls": 1000,
+    "maxTotalCalls": 200
+  },
+  "totalModelCalls": 0,
+  "results": [
+    {
+      "variant": "official",
+      "driver": "fixture",
+      "status": "completed",
+      "error": null,
+      "wallMs": 4062.999999965541,
+      "trace": [
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "for each item in items:",
+          "inputBytes": 29524,
+          "elapsedMs": 15.999999945051968,
+          "usage": null,
+          "action": "item = ui.next_item()"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "for each item in items:",
+          "inputBytes": 30396,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "if item is enabled:",
+          "inputBytes": 29731,
+          "elapsedMs": 16.00000006146729,
+          "usage": null,
+          "action": "judge = item['enabled']"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "if item is enabled:",
+          "inputBytes": 30436,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "open current item in browser",
+          "inputBytes": 29576,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "result = ui.act('click', 'open-' + item['id'])"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "open current item in browser",
+          "inputBytes": 32041,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "fill current item owner",
+          "inputBytes": 31424,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "result = ui.act('fill', 'owner', item['owner'])"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "fill current item owner",
+          "inputBytes": 32150,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "select priority from current item urgency",
+          "inputBytes": 31569,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "result = ui.act('select', 'priority', 'high' if item['urgent'] else 'normal')"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "select priority from current item urgency",
+          "inputBytes": 32285,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "save current item and confirm result",
+          "inputBytes": 31694,
+          "elapsedMs": 16.00000006146729,
+          "usage": null,
+          "action": "result = ui.act('click', 'save')"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "save current item and confirm result",
+          "inputBytes": 32454,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "for each item in items:",
+          "inputBytes": 31955,
+          "elapsedMs": 15.000000013969839,
+          "usage": null,
+          "action": "item = ui.next_item()"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "for each item in items:",
+          "inputBytes": 32267,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "if item is enabled:",
+          "inputBytes": 31888,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "judge = item['enabled']"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "if item is enabled:",
+          "inputBytes": 32294,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "open current item in browser",
+          "inputBytes": 31752,
+          "elapsedMs": 30.999999959021807,
+          "usage": null,
+          "action": "result = ui.act('click', 'open-' + item['id'])"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "open current item in browser",
+          "inputBytes": 32086,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "fill current item owner",
+          "inputBytes": 31783,
+          "elapsedMs": 15.999999945051968,
+          "usage": null,
+          "action": "result = ui.act('fill', 'owner', item['owner'])"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "fill current item owner",
+          "inputBytes": 32195,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "select priority from current item urgency",
+          "inputBytes": 31976,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "result = ui.act('select', 'priority', 'high' if item['urgent'] else 'normal')"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "select priority from current item urgency",
+          "inputBytes": 32334,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "save current item and confirm result",
+          "inputBytes": 32055,
+          "elapsedMs": 15.000000013969839,
+          "usage": null,
+          "action": "result = ui.act('click', 'save')"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "save current item and confirm result",
+          "inputBytes": 32503,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "for each item in items:",
+          "inputBytes": 32154,
+          "elapsedMs": 32.00000000651926,
+          "usage": null,
+          "action": "item = ui.next_item()"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "for each item in items:",
+          "inputBytes": 32315,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "if item is enabled:",
+          "inputBytes": 31936,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "judge = item['enabled']"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "if item is enabled:",
+          "inputBytes": 32342,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "open current item in browser",
+          "inputBytes": 31800,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "result = ui.act('click', 'open-' + item['id'])"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "open current item in browser",
+          "inputBytes": 32130,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "fill current item owner",
+          "inputBytes": 31827,
+          "elapsedMs": 16.00000006146729,
+          "usage": null,
+          "action": "result = ui.act('fill', 'owner', item['owner'])"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "fill current item owner",
+          "inputBytes": 32239,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "select priority from current item urgency",
+          "inputBytes": 32020,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "result = ui.act('select', 'priority', 'high' if item['urgent'] else 'normal')"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "select priority from current item urgency",
+          "inputBytes": 32378,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "save current item and confirm result",
+          "inputBytes": 32099,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "result = ui.act('click', 'save')"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "save current item and confirm result",
+          "inputBytes": 32547,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "for each item in items:",
+          "inputBytes": 32198,
+          "elapsedMs": 15.999999945051968,
+          "usage": null,
+          "action": "item = ui.next_item()"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "for each item in items:",
+          "inputBytes": 32358,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "if item is enabled:",
+          "inputBytes": 31979,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "judge = item['enabled']"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "if item is enabled:",
+          "inputBytes": 32385,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "open current item in browser",
+          "inputBytes": 31843,
+          "elapsedMs": 15.999999945051968,
+          "usage": null,
+          "action": "result = ui.act('click', 'open-' + item['id'])"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "open current item in browser",
+          "inputBytes": 32173,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "fill current item owner",
+          "inputBytes": 31870,
+          "elapsedMs": 15.999999945051968,
+          "usage": null,
+          "action": "result = ui.act('fill', 'owner', item['owner'])"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "fill current item owner",
+          "inputBytes": 32282,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "select priority from current item urgency",
+          "inputBytes": 32063,
+          "elapsedMs": 16.00000006146729,
+          "usage": null,
+          "action": "result = ui.act('select', 'priority', 'high' if item['urgent'] else 'normal')"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "select priority from current item urgency",
+          "inputBytes": 32417,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "save current item and confirm result",
+          "inputBytes": 32138,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "result = ui.act('click', 'save')"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "save current item and confirm result",
+          "inputBytes": 32586,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "for each item in items:",
+          "inputBytes": 32237,
+          "elapsedMs": 15.000000013969839,
+          "usage": null,
+          "action": "item = ui.next_item()"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "for each item in items:",
+          "inputBytes": 32400,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "if item is enabled:",
+          "inputBytes": 32021,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "judge = item['enabled']"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "if item is enabled:",
+          "inputBytes": 32428,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "break"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "for each item in items:",
+          "inputBytes": 32240,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "item = ui.next_item()"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "for each item in items:",
+          "inputBytes": 32400,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "if item is enabled:",
+          "inputBytes": 32021,
+          "elapsedMs": 15.999999945051968,
+          "usage": null,
+          "action": "judge = item['enabled']"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "if item is enabled:",
+          "inputBytes": 32426,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "open current item in browser",
+          "inputBytes": 31884,
+          "elapsedMs": 16.00000006146729,
+          "usage": null,
+          "action": "result = ui.act('click', 'open-' + item['id'])"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "open current item in browser",
+          "inputBytes": 32218,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "fill current item owner",
+          "inputBytes": 31915,
+          "elapsedMs": 15.999999945051968,
+          "usage": null,
+          "action": "result = ui.act('fill', 'owner', item['owner'])"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "fill current item owner",
+          "inputBytes": 32327,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "select priority from current item urgency",
+          "inputBytes": 32108,
+          "elapsedMs": 15.999999945051968,
+          "usage": null,
+          "action": "result = ui.act('select', 'priority', 'high' if item['urgent'] else 'normal')"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "select priority from current item urgency",
+          "inputBytes": 32466,
+          "elapsedMs": 15.000000013969839,
+          "usage": null,
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "save current item and confirm result",
+          "inputBytes": 32187,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "result = ui.act('click', 'save')"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "save current item and confirm result",
+          "inputBytes": 32635,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "for each item in items:",
+          "inputBytes": 32286,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "item = ui.next_item()"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "for each item in items:",
+          "inputBytes": 32574,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "break"
+        }
+      ],
+      "upstreamCommit": "ef5e2998ac2defa86e0dc4c13e7e00d595e1e7cf",
+      "count": 6,
+      "repeat": 1,
+      "actions": 20,
+      "passed": true,
+      "completed": 5,
+      "totalWallMs": 6301.6116,
+      "modelCalls": 0,
+      "usageKnown": false,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "actionQueries": 33,
+      "controlQueries": 33,
+      "records": {
+        "T001": {
+          "id": "T001",
+          "owner": "尹同学",
+          "priority": "high",
+          "commits": 1
+        },
+        "T002": {
+          "id": "T002",
+          "owner": "王同学",
+          "priority": "normal",
+          "commits": 1
+        },
+        "T003": {
+          "id": "T003",
+          "owner": "潘同学",
+          "priority": "normal",
+          "commits": 1
+        },
+        "T004": {
+          "id": "T004",
+          "owner": "尹同学",
+          "priority": "high",
+          "commits": 1
+        },
+        "T006": {
+          "id": "T006",
+          "owner": "潘同学",
+          "priority": "normal",
+          "commits": 1
+        }
+      }
+    },
+    {
+      "variant": "local",
+      "driver": "fixture",
+      "status": "completed",
+      "error": null,
+      "wallMs": 3297.000000020489,
+      "trace": [
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "for each item in items:",
+          "inputBytes": 29524,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "item = ui.next_item()"
+        },
+        {
+          "event": "localControl",
+          "line": "for each item in items:"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "if item is enabled:",
+          "inputBytes": 29902,
+          "elapsedMs": 15.000000013969839,
+          "usage": null,
+          "action": "judge = item['enabled']"
+        },
+        {
+          "event": "localControl",
+          "line": "if item is enabled:"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "open current item in browser",
+          "inputBytes": 29743,
+          "elapsedMs": 16.00000006146729,
+          "usage": null,
+          "action": "result = ui.act('click', 'open-' + item['id'])"
+        },
+        {
+          "event": "localControl",
+          "line": "open current item in browser"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "fill current item owner",
+          "inputBytes": 31600,
+          "elapsedMs": 15.000000013969839,
+          "usage": null,
+          "action": "result = ui.act('fill', 'owner', item['owner'])"
+        },
+        {
+          "event": "localControl",
+          "line": "fill current item owner"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "select priority from current item urgency",
+          "inputBytes": 31740,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "result = ui.act('select', 'priority', 'high' if item['urgent'] else 'normal')"
+        },
+        {
+          "event": "localControl",
+          "line": "select priority from current item urgency"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "save current item and confirm result",
+          "inputBytes": 31883,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "result = ui.act('click', 'save')"
+        },
+        {
+          "event": "localControl",
+          "line": "save current item and confirm result"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "for each item in items:",
+          "inputBytes": 32139,
+          "elapsedMs": 16.00000006146729,
+          "usage": null,
+          "action": "item = ui.next_item()"
+        },
+        {
+          "event": "localControl",
+          "line": "for each item in items:"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "if item is enabled:",
+          "inputBytes": 32059,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "judge = item['enabled']"
+        },
+        {
+          "event": "localControl",
+          "line": "if item is enabled:"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "open current item in browser",
+          "inputBytes": 31919,
+          "elapsedMs": 15.999999945051968,
+          "usage": null,
+          "action": "result = ui.act('click', 'open-' + item['id'])"
+        },
+        {
+          "event": "localControl",
+          "line": "open current item in browser"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "fill current item owner",
+          "inputBytes": 31959,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "result = ui.act('fill', 'owner', item['owner'])"
+        },
+        {
+          "event": "localControl",
+          "line": "fill current item owner"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "select priority from current item urgency",
+          "inputBytes": 32147,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "result = ui.act('select', 'priority', 'high' if item['urgent'] else 'normal')"
+        },
+        {
+          "event": "localControl",
+          "line": "select priority from current item urgency"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "save current item and confirm result",
+          "inputBytes": 32244,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "result = ui.act('click', 'save')"
+        },
+        {
+          "event": "localControl",
+          "line": "save current item and confirm result"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "for each item in items:",
+          "inputBytes": 32338,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "item = ui.next_item()"
+        },
+        {
+          "event": "localControl",
+          "line": "for each item in items:"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "if item is enabled:",
+          "inputBytes": 32107,
+          "elapsedMs": 16.00000006146729,
+          "usage": null,
+          "action": "judge = item['enabled']"
+        },
+        {
+          "event": "localControl",
+          "line": "if item is enabled:"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "open current item in browser",
+          "inputBytes": 31967,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "result = ui.act('click', 'open-' + item['id'])"
+        },
+        {
+          "event": "localControl",
+          "line": "open current item in browser"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "fill current item owner",
+          "inputBytes": 32003,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "result = ui.act('fill', 'owner', item['owner'])"
+        },
+        {
+          "event": "localControl",
+          "line": "fill current item owner"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "select priority from current item urgency",
+          "inputBytes": 32191,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "result = ui.act('select', 'priority', 'high' if item['urgent'] else 'normal')"
+        },
+        {
+          "event": "localControl",
+          "line": "select priority from current item urgency"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "save current item and confirm result",
+          "inputBytes": 32288,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "result = ui.act('click', 'save')"
+        },
+        {
+          "event": "localControl",
+          "line": "save current item and confirm result"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "for each item in items:",
+          "inputBytes": 32382,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "item = ui.next_item()"
+        },
+        {
+          "event": "localControl",
+          "line": "for each item in items:"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "if item is enabled:",
+          "inputBytes": 32150,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "judge = item['enabled']"
+        },
+        {
+          "event": "localControl",
+          "line": "if item is enabled:"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "open current item in browser",
+          "inputBytes": 32010,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "result = ui.act('click', 'open-' + item['id'])"
+        },
+        {
+          "event": "localControl",
+          "line": "open current item in browser"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "fill current item owner",
+          "inputBytes": 32046,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "result = ui.act('fill', 'owner', item['owner'])"
+        },
+        {
+          "event": "localControl",
+          "line": "fill current item owner"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "select priority from current item urgency",
+          "inputBytes": 32234,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "result = ui.act('select', 'priority', 'high' if item['urgent'] else 'normal')"
+        },
+        {
+          "event": "localControl",
+          "line": "select priority from current item urgency"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "save current item and confirm result",
+          "inputBytes": 32327,
+          "elapsedMs": 30.999999959021807,
+          "usage": null,
+          "action": "result = ui.act('click', 'save')"
+        },
+        {
+          "event": "localControl",
+          "line": "save current item and confirm result"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "for each item in items:",
+          "inputBytes": 32421,
+          "elapsedMs": 15.999999945051968,
+          "usage": null,
+          "action": "item = ui.next_item()"
+        },
+        {
+          "event": "localControl",
+          "line": "for each item in items:"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "if item is enabled:",
+          "inputBytes": 32192,
+          "elapsedMs": 0,
+          "usage": null,
+          "action": "judge = item['enabled']"
+        },
+        {
+          "event": "localControl",
+          "line": "if item is enabled:"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "for each item in items:",
+          "inputBytes": 32407,
+          "elapsedMs": 16.00000006146729,
+          "usage": null,
+          "action": "item = ui.next_item()"
+        },
+        {
+          "event": "localControl",
+          "line": "for each item in items:"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "if item is enabled:",
+          "inputBytes": 32192,
+          "elapsedMs": 31.00000007543713,
+          "usage": null,
+          "action": "judge = item['enabled']"
+        },
+        {
+          "event": "localControl",
+          "line": "if item is enabled:"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "open current item in browser",
+          "inputBytes": 32051,
+          "elapsedMs": 15.000000013969839,
+          "usage": null,
+          "action": "result = ui.act('click', 'open-' + item['id'])"
+        },
+        {
+          "event": "localControl",
+          "line": "open current item in browser"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "fill current item owner",
+          "inputBytes": 32091,
+          "elapsedMs": 16.00000006146729,
+          "usage": null,
+          "action": "result = ui.act('fill', 'owner', item['owner'])"
+        },
+        {
+          "event": "localControl",
+          "line": "fill current item owner"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "select priority from current item urgency",
+          "inputBytes": 32279,
+          "elapsedMs": 15.999999945051968,
+          "usage": null,
+          "action": "result = ui.act('select', 'priority', 'high' if item['urgent'] else 'normal')"
+        },
+        {
+          "event": "localControl",
+          "line": "select priority from current item urgency"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "save current item and confirm result",
+          "inputBytes": 32376,
+          "elapsedMs": 15.999999945051968,
+          "usage": null,
+          "action": "result = ui.act('click', 'save')"
+        },
+        {
+          "event": "localControl",
+          "line": "save current item and confirm result"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "for each item in items:",
+          "inputBytes": 32470,
+          "elapsedMs": 16.00000006146729,
+          "usage": null,
+          "action": "item = ui.next_item()"
+        },
+        {
+          "event": "localControl",
+          "line": "for each item in items:"
+        }
+      ],
+      "upstreamCommit": "ef5e2998ac2defa86e0dc4c13e7e00d595e1e7cf",
+      "count": 6,
+      "repeat": 1,
+      "actions": 20,
+      "passed": true,
+      "completed": 5,
+      "totalWallMs": 4448.8105,
+      "modelCalls": 0,
+      "usageKnown": false,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "actionQueries": 33,
+      "controlQueries": 0,
+      "records": {
+        "T001": {
+          "id": "T001",
+          "owner": "尹同学",
+          "priority": "high",
+          "commits": 1
+        },
+        "T002": {
+          "id": "T002",
+          "owner": "王同学",
+          "priority": "normal",
+          "commits": 1
+        },
+        "T003": {
+          "id": "T003",
+          "owner": "潘同学",
+          "priority": "normal",
+          "commits": 1
+        },
+        "T004": {
+          "id": "T004",
+          "owner": "尹同学",
+          "priority": "high",
+          "commits": 1
+        },
+        "T006": {
+          "id": "T006",
+          "owner": "潘同学",
+          "priority": "normal",
+          "commits": 1
+        }
+      }
+    }
+  ]
+}

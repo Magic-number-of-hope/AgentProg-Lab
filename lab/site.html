@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>云科校园 · 会议室预约沙盒</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:white;color:#182846;font:16px/1.4 "Microsoft YaHei",sans-serif;--blue:#4958db}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+button:disabled{cursor:default}
+header,.group,.title,.line,.room,footer,.submit{display:flex;align-items:center}
+header{height:45px;padding:0 21px;justify-content:space-between;border-bottom:1px solid #e7eaf1}
+.group{gap:9px;font-size:17px;font-weight:700}
+.group b{height:16px;border-left:1px solid #c5cbda;margin:0 4px}
+.group span{font-weight:500;color:#4e5c74}
+#receipt{color:#657491;font-size:15px}
+#receipt.ok{color:#007954;font-weight:700}
+#receipt.alarm{color:#b74e1f;font-weight:700}
+main{margin:0 21px}
+.request{height:94px;display:flex;align-items:center;justify-content:space-between}
+.line{gap:12px;color:#4b5d7d;font-size:16px}
+.line strong{background:#eef1fb;color:#415486;border-radius:5px;padding:1px 7px;font:600 15px/1.5 Consolas,monospace}
+.line span{display:flex;align-items:center;gap:6px}
+.line svg{height:17px;width:17px;color:#687d9f;fill:none;stroke:currentColor;stroke-width:1.7}
+#text{font-size:19px;font-weight:700;margin:7px 0 0}
+#open{min-width:120px;height:40px;border:1px solid #a1abfa;background:#f0f2ff;color:#3548ce;border-radius:8px;font-weight:600}
+#open:disabled{border-color:transparent;background:none;color:#52647f}
+.title{height:25px;gap:13px;font-size:17px;line-height:1.3}
+.title span{font-size:15px;color:#67738d}
+.title:after{content:"";border-top:1px solid #e6eaf3;flex:1}
+#rooms{display:grid;grid-template-columns:repeat(3,1fr);gap:11px;margin-top:10px}
+.room{position:relative;text-align:left;padding:0 6px;gap:6px;border:1px solid #dfe4ef;border-radius:11px;background:#fff;height:106px}
+.room .scene{width:104px;height:95px}
+.room strong{font-size:18px;font-weight:700}
+.room small{display:block;margin-top:4px;font-size:15px;color:#586988}
+.room em{display:block;font:500 14px/1.5 "Microsoft YaHei";white-space:nowrap;color:#425982}
+.room i{position:absolute;top:11px;right:11px;width:17px;height:17px;border-radius:50%;border:1.6px solid #c2cce1}
+.room[aria-pressed=true]{border-color:#5260e1;background:#f2f4ff;box-shadow:inset 0 0 0 1px #5260e1}
+.room[aria-pressed=true] i{background:#4958db;border:0}
+.room[aria-pressed=true] i:after{content:"";display:block;border:solid white;border-width:0 2px 2px 0;transform:rotate(45deg);margin:2px 0 0 6px;width:4px;height:9px}
+footer{height:100px;gap:17px;align-items:flex-end;padding-bottom:19px}
+footer label{flex:1;font-size:15px;font-weight:600;color:#52617a}
+footer input,footer select{display:block;width:100%;margin-top:5px;height:43px;padding:0 12px;font-size:17px;background:white;border-radius:8px;border:1px solid #d6ddec;font-weight:500;color:#243353}
+footer select:invalid,input::placeholder{color:#808fab}
+footer input:disabled,footer select:disabled{opacity:1;background:#f8f9fc}
+.submit{height:43px;gap:8px;justify-content:center;width:173px;font-size:17px;font-weight:700;background:var(--blue);color:white;border-radius:8px}
+.submit:disabled{background:#e9ecf7;color:#66769b}
+input:focus,select:focus,button:focus{outline:none}
+body[data-next=name] input,body[data-next=time] select{border-color:#5665ee;box-shadow:0 0 0 3px #eeefff}
+body[data-next=room] .title b{color:#3b4fd9}
+body[data-next=room] .room{border-color:#aeb8f4;background:#fbfcff}
+body[data-next=open] #open{background:var(--blue);color:white}
+</style>
+</head>
+<body>
+<header>
+  <div class="group">
+    <svg width="25" height="25" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="#4958db"/><path d="M5 11L14 6L23 11L14 16Z" fill="white"/><path d="M8 15L14 18L20 15V19L14 22L8 19Z" fill="#c5d5ff"/></svg>
+    云科校园<b></b><span>会议室预约</span>
+  </div>
+  <div id="receipt" role="status">模拟场地</div>
+</header>
+<main>
+  <div class="request">
+    <div>
+      <div class="line"><strong id="id"></strong>
+        <span><svg viewBox="0 0 20 20"><circle cx="10" cy="6" r="3.7"/><path d="M3 18C3 10 17 10 17 18"/></svg><span id="applicant"></span></span>
+        <span><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="8.5"/><path d="M10 4V10L14 12"/></svg><span id="slot"></span></span>
+      </div>
+      <p id="text"></p>
+    </div>
+    <button id="open">打开申请</button>
+  </div>
+  <div class="title"><b>选择会议室</b><span>优先选择满足需求的最小房间</span></div>
+  <div id="rooms"></div>
+  <footer>
+    <label>申请人<input id="name" placeholder="填写姓名" autocomplete="off" spellcheck="false"></label>
+    <label>预约时段<select id="time" required><option value="">选择时段</option></select></label>
+    <button id="submit" class="submit">提交预约
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"><path d="M4 12H19M13 6L19 12L13 18"/></svg>
+    </button>
+  </footer>
+</main>
+<script>
+const $=s=>document.querySelector(s), list=()=>Array.from(document.querySelectorAll('.room'));
+const editor=$('#name'), slot=$('#time'), open=$('#open'), submit=$('#submit'), badge=$('#receipt');
+let active=false,receipt=null,count=0;
+function art(id){
+  const [lite,tint,ink]=({A:['#e0ebff','#90b3f0','#4678c5'],B:['#ebe6ff','#bea6f5','#7254c3'],C:['#ddf2f3','#89d1cf','#238989']})[id];
+  const seat=(x,y)=>'<g transform="translate('+x+' '+y+')"><path d="M0 1V9M8 1V9" stroke="#526182" stroke-width="1.5"/><rect width="12" height="7" x="-2" y="-4" rx="3" fill="'+ink+'"/><rect width="12" height="8" x="-2" y="-9" rx="3.5" fill="'+tint+'"/></g>';
+  const display=id==='A'?'<path d="M45 27H54V32H63M63 27H71M49 38H57V35" fill="none" stroke="'+ink+'" stroke-width="1.7"/>':
+    '<rect x="41" y="24" width="31" height="15" rx="2" fill="'+ink+'"/><rect x="51" y="28" width="8" height="7" rx="2" fill="white"/><path fill="white" d="M60 30L64 28V35L60 33Z"/>';
+  return '<svg class="scene" viewBox="0 0 112 100" aria-hidden="true">'+
+    '<rect x="4" y="5" width="104" height="90" rx="16" fill="'+lite+'"/>'+
+    '<path d="M12 14L28 22V61L12 80ZM100 14L84 22V61L100 80Z" fill="'+tint+'" opacity=".34"/>'+
+    '<path d="M28 61H84L100 80H12Z" fill="'+tint+'" opacity=".24"/>'+
+    '<path d="M20 18V70M92 18V70" stroke="white" stroke-width="2.5"/>'+
+    '<rect x="37" y="19" width="39" height="25" rx="3" fill="white" stroke="'+tint+'" stroke-width="1.6"/>'+display+
+    seat(38,56)+seat(65,56)+(id==='C'?seat(24,62)+seat(80,62):'')+
+    '<path d="M38 65V80M74 65V80" stroke="#525f7e" stroke-width="2.5"/>'+
+    '<path d="M38 53H74L85 68L83 72H29L27 68Z" fill="'+ink+'"/><path d="M38 51H74L85 67H27Z" fill="white" stroke="'+tint+'"/>'+
+    '<path d="M51 55H61L63 61H49Z" fill="'+lite+'"/>'+seat(30,77)+seat(74,77)+(id==='A'?'':seat(52,78))+'</svg>';
+}
+function setup({rooms,times}){
+  for(const t of times)slot.add(new Option(t,t));
+  for(const r of rooms){
+    const b=document.createElement('button');
+    b.className='room';b.dataset.room=r.id;
+    b.innerHTML=art(r.id)+'<div><strong>'+r.name+'</strong><small>'+r.id+' 区 · '+r.capacity+' 人</small><em>'+r.devices.join(' · ')+'</em></div><i></i>';
+    b.onclick=()=>{list().forEach(btn=>btn.setAttribute('aria-pressed',String(btn===b)));update()};
+    $('#rooms').append(b);
+  }
+}
+function view(){
+  return {
+    request:{id:$('#id').innerText,name:$('#applicant').innerText,time:$('#slot').innerText,text:$('#text').innerText},
+    rooms:list().map(b=>({id:b.dataset.room,name:b.querySelector('strong').innerText,
+      capacity:parseInt(b.querySelector('small').innerText.split('·')[1]),devices:b.querySelector('em').innerText.split(' · ')})),
+    open:active,selected:{room:$('[aria-pressed="true"]')?.dataset.room||'',name:editor.value,time:slot.value},receipt
+  };
+}
+function update(){
+  const {room,name,time}=view().selected;
+  open.disabled=active;
+  open.innerText=active?'申请已展开':'打开申请';
+  list().forEach(b=>b.disabled=!active);
+  editor.disabled=slot.disabled=!active;
+  submit.disabled=!active||!room||!name||!time;
+  document.body.dataset.next=!active?'open':!room?'room':!name?'name':!time?'time':!receipt?'submit':'done';
+  if(receipt){
+    badge.className=receipt.commits===1?'ok':'alarm';
+    badge.innerText=receipt.id+' 已提交 '+receipt.commits+' 次　共 '+count+' 条预约';
+  }else{
+    badge.className='';
+    badge.innerText='模拟场地　已预约 '+count+' 条';
+  }
+}
+function hide(){
+  active=false;
+  list().forEach(b=>b.setAttribute('aria-pressed','false'));
+  editor.value=slot.value='';
+  update();
+}
+function focusRequest({id,name,time,text}){
+  $('#id').textContent=id;$('#applicant').textContent=name;
+  $('#slot').textContent=time;$('#text').textContent=text;
+  receipt=null;
+  hide();
+}
+open.onclick=()=>{active=true;update()};
+editor.oninput=slot.onchange=update;
+submit.onclick=async()=>{
+  submit.disabled=true;
+  try{
+    const v=view();
+    receipt=await window.saveBooking({id:v.request.id,...v.selected});
+    count=receipt.count;
+    update();
+  }catch{
+    document.body.dataset.error='1';
+    badge.className='alarm';badge.innerText='请核对申请内容';
+  }
+};
+window.desk={setup,focus:focusRequest,hide,view};
+</script>
+</body>
+</html>

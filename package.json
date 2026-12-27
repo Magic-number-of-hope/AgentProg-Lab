@@ -1,0 +1,24 @@
+{
+  "name": "agentprog-browser-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node lab/server.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "setup:official": "node official/setup.mjs",
+    "compare:official": "node tests/official-comparison.mjs",
+    "test:official": "node tests/official-comparison.mjs --fixture",
+    "compare": "node tests/comparison.mjs",
+    "benchmark": "node tests/benchmark.mjs",
+    "demo:capture": "node tests/demo.mjs",
+    "start:legacy": "node src/server.mjs",
+    "lab:test": "node lab/check.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "playwright": "1.62.1"
+  }
+}

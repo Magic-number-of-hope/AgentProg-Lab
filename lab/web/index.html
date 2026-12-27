@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>AgentProg Lab · 智慧校园实验台</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%233759ef' d='M20 0L40 36H28L20 21L12 36H0Z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/ui.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a id="logo" href="#desk" aria-label="AgentProg Lab 实验台">
+<svg viewBox="0 0 38 36" width="39" height="37"><path d="M1 30 15 5q4-7 8 0l14 25q1 3-2 3h-7L19 16 10 33H3q-3 0-2-3Z" fill="#3459ed"/><path d="m14 33 5-10 6 10Z" fill="#20b69c"/><path d="M19 16 9.9 33H3q-3 0-2-3L12 10Z" fill="#4368ff"/></svg>
+<b>AgentProg</b><span>Lab</span></a>
+<nav></nav>
+<div class="tools"><button id="api"></button><i></i><button id="full" class="icon" title="全屏展示" aria-label="全屏展示"></button></div>
+</div></header>
+<main class="wrap">
+<div id="message" hidden role="alert"></div>
+<section id="desk">
+<div class="hero"><div><h1>会议室预约对照实验</h1><div class="meta" id="meta"></div></div><div class="actions" id="actions"></div></div>
+<div id="scrub" hidden><button class="icon" id="play"></button><strong>实录回放</strong><input type="range" min="0" value="0" id="seek" aria-label="回放位置"><span id="at"></span><select id="speed" aria-label="播放速度"><option value=".5">0.5×</option><option selected value="1">1×</option><option value="2">2×</option><option value="4">4×</option><option value="8">8×</option></select><button id="leave" class="plain">退出回放</button></div>
+<div id="screens" class="cols"></div>
+<div class="cols conclusion"><section class="box" id="allocation"></section><section class="box" id="gains"></section></div>
+<section class="box detail"><div class="boxhead"><div id="detailtabs"></div><div id="file"></div></div><div id="data"></div></section>
+</section>
+<section id="ablate" hidden></section>
+<section id="records" hidden></section>
+<section id="method" hidden></section>
+<footer>AgentProg Lab <span>智慧校园合成场景，不连接真实预约系统</span><a href="#method">实验口径与边界</a></footer>
+</main>
+<dialog id="modal"><div id="pop"></div></dialog>
+<div id="toast" hidden role="status"></div>
+<script type="module" src="/app.js"></script>
+</body></html>

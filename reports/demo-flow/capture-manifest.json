@@ -1,0 +1,383 @@
+{
+  "generatedAt": "2026-12-11T15:50:27.312Z",
+  "source": "Actual dashboard/browser screenshots captured with Playwright; no image fabrication or compositing.",
+  "mode": "offline rule decisions + actual browser interaction; no LLM calls; separate from prior real-model performance report",
+  "shots": [
+    {
+      "name": "01-task-ready",
+      "file": "reports/demo-flow/01-task-ready.png",
+      "surface": "dashboard",
+      "sha256": "b72fc4b585c78383c867ef976770eaeca2311521d89d7da4289910ba2e9f09af",
+      "capturedAt": "2026-12-11T15:50:02.236Z",
+      "driver": "offline",
+      "strategy": "hybrid",
+      "status": "ready",
+      "index": 0,
+      "pc": 0,
+      "completed": [],
+      "metrics": {
+        "actions": 0,
+        "policyDecisions": 0,
+        "controlDecisions": 0,
+        "modelCalls": 0,
+        "promptBytes": 0,
+        "maxPromptBytes": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "usageKnown": true,
+        "recoveries": 0,
+        "elapsedMs": 0
+      },
+      "records": {},
+      "recentEvents": []
+    },
+    {
+      "name": "02-item-opened",
+      "file": "reports/demo-flow/02-item-opened.png",
+      "surface": "business",
+      "sha256": "482ed2bd9caeb8ca034c7b98a00f492a00ba4b7e63307203b65e35dcf248f48a",
+      "capturedAt": "2026-12-11T15:50:03.907Z",
+      "driver": "offline",
+      "strategy": "hybrid",
+      "status": "paused",
+      "index": 0,
+      "pc": 1,
+      "completed": [],
+      "metrics": {
+        "actions": 1,
+        "policyDecisions": 1,
+        "controlDecisions": 0,
+        "modelCalls": 0,
+        "promptBytes": 1173,
+        "maxPromptBytes": 1173,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "usageKnown": true,
+        "recoveries": 0,
+        "elapsedMs": 492.8477499999999
+      },
+      "records": {},
+      "recentEvents": [
+        {
+          "time": "2026-12-11T15:50:02.758Z",
+          "type": "success",
+          "index": 0,
+          "pc": 0,
+          "step": "open",
+          "result": "打开当前工单已确认"
+        }
+      ]
+    },
+    {
+      "name": "03-fields-filled",
+      "file": "reports/demo-flow/03-fields-filled.png",
+      "surface": "business",
+      "sha256": "6351b056b107bdbbb8cd77f0748c3483b9e2e0da4edc436e7ef5515e823cfe6c",
+      "capturedAt": "2026-12-11T15:50:06.280Z",
+      "driver": "offline",
+      "strategy": "hybrid",
+      "status": "paused",
+      "index": 0,
+      "pc": 3,
+      "completed": [],
+      "metrics": {
+        "actions": 3,
+        "policyDecisions": 3,
+        "controlDecisions": 0,
+        "modelCalls": 0,
+        "promptBytes": 4594,
+        "maxPromptBytes": 1786,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "usageKnown": true,
+        "recoveries": 0,
+        "elapsedMs": 636.1254580000004
+      },
+      "records": {},
+      "recentEvents": [
+        {
+          "time": "2026-12-11T15:50:02.758Z",
+          "type": "success",
+          "index": 0,
+          "pc": 0,
+          "step": "open",
+          "result": "打开当前工单已确认"
+        },
+        {
+          "time": "2026-12-11T15:50:03.983Z",
+          "type": "success",
+          "index": 0,
+          "pc": 1,
+          "step": "owner",
+          "result": "填写负责人已确认"
+        },
+        {
+          "time": "2026-12-11T15:50:05.111Z",
+          "type": "success",
+          "index": 0,
+          "pc": 2,
+          "step": "priority",
+          "result": "根据紧急程度选择优先级已确认"
+        }
+      ]
+    },
+    {
+      "name": "04-batch-completed",
+      "file": "reports/demo-flow/04-batch-completed.png",
+      "surface": "dashboard",
+      "sha256": "fccccf46be5dae255c14e272dfcce5a81e6eed9e761f79ed34610017f594c11d",
+      "capturedAt": "2026-12-11T15:50:14.631Z",
+      "driver": "offline",
+      "strategy": "hybrid",
+      "status": "completed",
+      "index": 6,
+      "pc": 0,
+      "completed": [
+        "T001",
+        "T002",
+        "T003",
+        "T004",
+        "T006"
+      ],
+      "metrics": {
+        "actions": 17,
+        "policyDecisions": 17,
+        "controlDecisions": 0,
+        "modelCalls": 0,
+        "promptBytes": 29501,
+        "maxPromptBytes": 1943,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "usageKnown": true,
+        "recoveries": 0,
+        "elapsedMs": 1742.4084979999998
+      },
+      "records": {
+        "T001": {
+          "id": "T001",
+          "owner": "尹同学",
+          "priority": "high",
+          "commits": 1
+        },
+        "T002": {
+          "id": "T002",
+          "owner": "王同学",
+          "priority": "normal",
+          "commits": 1
+        },
+        "T003": {
+          "id": "T003",
+          "owner": "潘同学",
+          "priority": "normal",
+          "commits": 1
+        },
+        "T004": {
+          "id": "T004",
+          "owner": "尹同学",
+          "priority": "high",
+          "commits": 1
+        },
+        "T006": {
+          "id": "T006",
+          "owner": "潘同学",
+          "priority": "normal",
+          "commits": 1
+        }
+      },
+      "recentEvents": [
+        {
+          "time": "2026-12-11T15:50:12.137Z",
+          "type": "skip",
+          "index": 4,
+          "pc": 0,
+          "step": "open",
+          "result": "条件分支：此工单停用，跳过"
+        },
+        {
+          "time": "2026-12-11T15:50:12.223Z",
+          "type": "success",
+          "index": 5,
+          "pc": 0,
+          "step": "open",
+          "result": "打开当前工单已确认"
+        },
+        {
+          "time": "2026-12-11T15:50:12.673Z",
+          "type": "success",
+          "index": 5,
+          "pc": 1,
+          "step": "owner",
+          "result": "填写负责人已确认"
+        },
+        {
+          "time": "2026-12-11T15:50:13.055Z",
+          "type": "reconcile",
+          "index": 5,
+          "pc": 2,
+          "step": "priority",
+          "result": "页面已满足完成条件，直接对齐进度"
+        },
+        {
+          "time": "2026-12-11T15:50:13.507Z",
+          "type": "success",
+          "index": 5,
+          "pc": 3,
+          "step": "save",
+          "result": "提交并确认结果已确认"
+        }
+      ]
+    },
+    {
+      "name": "05-commit-interrupted",
+      "file": "reports/demo-flow/05-commit-interrupted.png",
+      "surface": "business",
+      "sha256": "232aaec438c8aeae9abb539a14cf812c77701dcad1c57d3ce09c482caa693bc3",
+      "capturedAt": "2026-12-11T15:50:18.877Z",
+      "driver": "offline",
+      "strategy": "hybrid",
+      "status": "paused",
+      "index": 0,
+      "pc": 3,
+      "completed": [],
+      "metrics": {
+        "actions": 4,
+        "policyDecisions": 4,
+        "controlDecisions": 0,
+        "modelCalls": 0,
+        "promptBytes": 6381,
+        "maxPromptBytes": 1787,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "usageKnown": true,
+        "recoveries": 1,
+        "elapsedMs": 667.7533739999963
+      },
+      "records": {
+        "T001": {
+          "id": "T001",
+          "owner": "尹同学",
+          "priority": "high",
+          "commits": 1
+        }
+      },
+      "recentEvents": [
+        {
+          "time": "2026-12-11T15:50:16.087Z",
+          "type": "success",
+          "index": 0,
+          "pc": 0,
+          "step": "open",
+          "result": "打开当前工单已确认"
+        },
+        {
+          "time": "2026-12-11T15:50:16.540Z",
+          "type": "success",
+          "index": 0,
+          "pc": 1,
+          "step": "owner",
+          "result": "填写负责人已确认"
+        },
+        {
+          "time": "2026-12-11T15:50:16.994Z",
+          "type": "success",
+          "index": 0,
+          "pc": 2,
+          "step": "priority",
+          "result": "根据紧急程度选择优先级已确认"
+        },
+        {
+          "time": "2026-12-11T15:50:17.394Z",
+          "type": "error",
+          "index": 0,
+          "pc": 3,
+          "step": "save",
+          "result": "提交已生效但响应中断，暂停等待重新核对"
+        }
+      ]
+    },
+    {
+      "name": "06-resume-verified",
+      "file": "reports/demo-flow/06-resume-verified.png",
+      "surface": "dashboard",
+      "sha256": "bded3adb09a40fd84b91634dd4019893a4cc9d3806fd8d4b25f852cc17173000",
+      "capturedAt": "2026-12-11T15:50:20.060Z",
+      "driver": "offline",
+      "strategy": "hybrid",
+      "status": "paused",
+      "index": 1,
+      "pc": 0,
+      "completed": [
+        "T001"
+      ],
+      "metrics": {
+        "actions": 4,
+        "policyDecisions": 4,
+        "controlDecisions": 0,
+        "modelCalls": 0,
+        "promptBytes": 6381,
+        "maxPromptBytes": 1787,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "usageKnown": true,
+        "recoveries": 1,
+        "elapsedMs": 668.2767899999963
+      },
+      "records": {
+        "T001": {
+          "id": "T001",
+          "owner": "尹同学",
+          "priority": "high",
+          "commits": 1
+        }
+      },
+      "recentEvents": [
+        {
+          "time": "2026-12-11T15:50:16.087Z",
+          "type": "success",
+          "index": 0,
+          "pc": 0,
+          "step": "open",
+          "result": "打开当前工单已确认"
+        },
+        {
+          "time": "2026-12-11T15:50:16.540Z",
+          "type": "success",
+          "index": 0,
+          "pc": 1,
+          "step": "owner",
+          "result": "填写负责人已确认"
+        },
+        {
+          "time": "2026-12-11T15:50:16.994Z",
+          "type": "success",
+          "index": 0,
+          "pc": 2,
+          "step": "priority",
+          "result": "根据紧急程度选择优先级已确认"
+        },
+        {
+          "time": "2026-12-11T15:50:17.394Z",
+          "type": "error",
+          "index": 0,
+          "pc": 3,
+          "step": "save",
+          "result": "提交已生效但响应中断，暂停等待重新核对"
+        },
+        {
+          "time": "2026-12-11T15:50:18.897Z",
+          "type": "reconcile",
+          "index": 0,
+          "pc": 3,
+          "step": "save",
+          "result": "页面已满足完成条件，直接对齐进度"
+        }
+      ]
+    }
+  ],
+  "finalCheck": {
+    "normalAndRecoveryCompleted": 5,
+    "eachSavedOnce": true,
+    "modelCalls": 0,
+    "pageErrors": []
+  }
+}

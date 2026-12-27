@@ -1,0 +1,118 @@
+{
+  "generatedAt": "2026-11-29T17:24:58.561Z",
+  "model": "qwen4-max",
+  "parameters": {
+    "temperature": 0,
+    "maxOutputTokens": 2048,
+    "thinking": "provider default",
+    "counts": [
+      1,
+      3,
+      6
+    ],
+    "repeats": 1,
+    "maxCalls": 100,
+    "maxTotalCalls": 200
+  },
+  "counts": [
+    1,
+    3,
+    6
+  ],
+  "official": {
+    "runs": 3,
+    "passed": 3,
+    "calls": 119,
+    "input": 827507,
+    "output": 39713,
+    "seconds": 474.745284333,
+    "cached": 659712
+  },
+  "local": {
+    "runs": 3,
+    "passed": 3,
+    "calls": 59,
+    "input": 399158,
+    "output": 13216,
+    "seconds": 204.6041488749999,
+    "cached": 358400
+  },
+  "reductions": {
+    "calls": "50.4",
+    "input": "51.8",
+    "output": "66.7",
+    "totalTokens": "52.4",
+    "time": "56.9"
+  },
+  "diagnosticCalls": 30,
+  "connectivityCalls": 1,
+  "formalCalls": 178,
+  "records": [
+    {
+      "count": 1,
+      "variant": "official",
+      "passed": true,
+      "completed": 1,
+      "calls": 14,
+      "input": 88916,
+      "output": 3572,
+      "seconds": 51.40742075,
+      "usageKnown": true
+    },
+    {
+      "count": 1,
+      "variant": "local",
+      "passed": true,
+      "completed": 1,
+      "calls": 7,
+      "input": 43307,
+      "output": 1430,
+      "seconds": 23.518842541999998,
+      "usageKnown": true
+    },
+    {
+      "count": 3,
+      "variant": "local",
+      "passed": true,
+      "completed": 3,
+      "calls": 19,
+      "input": 124991,
+      "output": 4253,
+      "seconds": 65.674789833,
+      "usageKnown": true
+    },
+    {
+      "count": 3,
+      "variant": "official",
+      "passed": true,
+      "completed": 3,
+      "calls": 38,
+      "input": 255966,
+      "output": 11090,
+      "seconds": 143.80579224999997,
+      "usageKnown": true
+    },
+    {
+      "count": 6,
+      "variant": "official",
+      "passed": true,
+      "completed": 5,
+      "calls": 67,
+      "input": 482625,
+      "output": 25051,
+      "seconds": 279.532071333,
+      "usageKnown": true
+    },
+    {
+      "count": 6,
+      "variant": "local",
+      "passed": true,
+      "completed": 5,
+      "calls": 33,
+      "input": 230860,
+      "output": 7533,
+      "seconds": 115.41051649999991,
+      "usageKnown": true
+    }
+  ]
+}

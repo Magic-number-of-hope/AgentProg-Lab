@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {freshRun,nextPC,contextFor,ruleAction} from '../src/core.mjs';
+test('顺序与循环边界，限制任务规模',()=>{let r=freshRun();r.pc=3;assert.deepEqual(nextPC(r),{index:1,pc:0});assert.throws(()=>freshRun({count:101}));});
+test('精简输入保留当前变量，裁去前次循环大段历史',()=>{let r=freshRun({count:20});r.index=10;r.events=Array.from({length:10},(_,index)=>({index,pc:0,type:'success',result:'x'.repeat(1000)}));const small=contextFor(r,{elements:[]});r.strategy='reference';const large=contextFor(r,{elements:[]});assert.equal(small.variables.item.id,'T011');assert.ok(JSON.stringify(small).length<JSON.stringify(large).length/5)});
+test('异常页面优先处理弹窗，条件分支只改变优先级',()=>{const r=freshRun();const c=contextFor(r,{elements:[{id:'dismiss'}]});assert.equal(ruleAction(c).target,'dismiss');r.pc=2;assert.equal(ruleAction(contextFor(r,{elements:[]})).value,'high')});

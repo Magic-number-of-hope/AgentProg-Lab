@@ -1,0 +1,23 @@
+{
+  "repository": "https://github.com/MobileLLM/AgentProg",
+  "commit": "ef5e2998ac2defa86e0dc4c13e7e00d595e1e7cf",
+  "files": {
+    "agentprog/plan/workflow_utils.py": "98f1b838d27a87f033bdd20eca838400fe3934ece9cfbc9d152d318ea1f3ba5b",
+    "agentprog/plan/agentprog_utils.py": "9da633cf293242a411130081ecf0847f72d5193bcffa71852fed2ae688692d33",
+    "agentprog/all_utils/ast_utils.py": "62de953c52a3f164862bf41fec62c12f2b386028f664bf70d4f8d7075af441dd",
+    "agentprog/all_utils/general_utils.py": "2df6921cf3a6b00dab6a29c9b42bec5ba6dbbfe78407a18c5c068ef232c636ee",
+    "agentprog/all_utils/log_utils.py": "d1028d072373ab5a8b2f7f1310ab93edfdacf6d123331f8ac6f4a7f9b9ad464e",
+    "agentprog/all_utils/debug.py": "b40a02890a05212c8deede94086c9027ef9025882b2d3a7782179f0f68379232",
+    "agentprog/plan/belief/belief_state.py": "7646ea6de75924339444708c5c6b28cd99efaab5b2215734f094f8c438dadedf",
+    "agentprog/plan/code_exec/workflow/core/agentprog.py": "f67234dd9d1b899a77b8afb61e98de54b7d41fa1bd7047ba7f2d45cdfd4f2a9f",
+    "agentprog/plan/code_exec/workflow/config/core_config.py": "ecfb7f5d27edba56a3631815cec2dc15a1d7bbfa2f3c612c4523b1a27af209a6",
+    "agentprog/plan/code_exec/workflow/workflow_prompts/workflow_prompt_set.py": "59754857c50d17fcdb4fc444de92229c786dcb179b8e94b1c5b7003c3794df2a",
+    "agentprog/plan/code_exec/workflow/workflow_prompts/additional_info_prompts.py": "eb6c822dc9f3539f813e56f6ac8536eab022826e7bb2ccf072ed922d6d2e9f11",
+    "agentprog/plan/code_exec/workflow/workflow_prompts/core_prompts/cot_core_prompt.py": "f04b0256ef487b9b22e3cc1184902bd8a269a476617b4c86fb5c6e87cbc86693",
+    "agentprog/plan/code_exec/workflow/workflow_prompts/core_prompts/cot_core_prompt_w_belief_state.py": "4fbcfe51cb7f7260f2887662a800a0264edd60bae49afde708fcb7fe9e050a60",
+    "agentprog/plan/code_exec/workflow/workflow_prompts/example_prompts/mobile_example_prompt.py": "b838c4b8232c88f8908c388d547c4f732804f180f8be10bb51b421fbd78c7e9d",
+    "agentprog/plan/code_exec/general_prompts/framework_prompts/mobile_prompt.py": "9fd400ea29f497827f4085f80359ed151b7054e5bd1f42cff9436491cf26d412",
+    "LICENSE": "751123fccb2fd04b5c08b8c712a68a8bc69f56391593711efbfa533eaebbdb10"
+  },
+  "changes": "Vendored files are byte-for-byte upstream. Runtime bootstrap skips mobile imports and UI dashboards. Browser tool adapter, transport, fixed shared workflow and local-control subclass are outside vendor."
+}

@@ -1,0 +1,4081 @@
+{
+  "generatedAt": "2026-11-29T17:24:58.561Z",
+  "kind": "real-model-same-task-comparison",
+  "scope": "Unmodified official execution core, shared fixed STP, browser DOM adapter and constrained script toolset. Local variant changes only status update. Excludes STP generation, mobile environment, vision and grounding models. Not full original benchmark reproduction.",
+  "model": "qwen4-max",
+  "parameters": {
+    "temperature": 0,
+    "maxOutputTokens": 2048,
+    "thinking": "provider default",
+    "counts": [
+      1,
+      3,
+      6
+    ],
+    "repeats": 1,
+    "maxCalls": 100,
+    "maxTotalCalls": 200
+  },
+  "totalModelCalls": 178,
+  "results": [
+    {
+      "variant": "official",
+      "driver": "llm",
+      "status": "completed",
+      "error": null,
+      "wallMs": 51125.03062514588,
+      "trace": [
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "for each item in items:",
+          "inputBytes": 28329,
+          "elapsedMs": 3742.5919589586556,
+          "usage": {
+            "prompt_tokens": 5891,
+            "total_tokens": 6078,
+            "completion_tokens": 187,
+            "prompt_tokens_details": {
+              "cached_tokens": 5888,
+              "text_tokens": 5891
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 24
+            }
+          },
+          "action": "item = ui.next_item()"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "for each item in items:",
+          "inputBytes": 29425,
+          "elapsedMs": 3413.5767077095807,
+          "usage": {
+            "prompt_tokens": 6134,
+            "total_tokens": 6347,
+            "completion_tokens": 213,
+            "prompt_tokens_details": {
+              "cached_tokens": 5120,
+              "text_tokens": 6134
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 38
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "if item is enabled:",
+          "inputBytes": 28827,
+          "elapsedMs": 2560.8007917180657,
+          "usage": {
+            "prompt_tokens": 6020,
+            "total_tokens": 6220,
+            "completion_tokens": 200,
+            "prompt_tokens_details": {
+              "cached_tokens": 5632,
+              "text_tokens": 6020
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 20
+            }
+          },
+          "action": "judge = item['enabled']"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "if item is enabled:",
+          "inputBytes": 29532,
+          "elapsedMs": 3743.9680001698434,
+          "usage": {
+            "prompt_tokens": 6167,
+            "total_tokens": 6365,
+            "completion_tokens": 198,
+            "prompt_tokens_details": {
+              "cached_tokens": 5120,
+              "text_tokens": 6167
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 17
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "open current item in browser",
+          "inputBytes": 28676,
+          "elapsedMs": 3931.8106658756733,
+          "usage": {
+            "prompt_tokens": 5993,
+            "total_tokens": 6321,
+            "completion_tokens": 328,
+            "prompt_tokens_details": {
+              "cached_tokens": 5632,
+              "text_tokens": 5993
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 22
+            }
+          },
+          "action": "result = ui.act(\"click\", \"open-T001\")"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "open current item in browser",
+          "inputBytes": 30605,
+          "elapsedMs": 3614.728583022952,
+          "usage": {
+            "prompt_tokens": 6495,
+            "total_tokens": 6775,
+            "completion_tokens": 280,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 6495
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 60
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "fill current item owner",
+          "inputBytes": 30086,
+          "elapsedMs": 4488.2308752276,
+          "usage": {
+            "prompt_tokens": 6394,
+            "total_tokens": 6638,
+            "completion_tokens": 244,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 6394
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 20
+            }
+          },
+          "action": "result = ui.act(\"fill\", \"owner\", \"尹同学\")"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "fill current item owner",
+          "inputBytes": 30816,
+          "elapsedMs": 3155.701749958098,
+          "usage": {
+            "prompt_tokens": 6541,
+            "total_tokens": 6776,
+            "completion_tokens": 235,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 6541
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 22
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "select priority from current item urgency",
+          "inputBytes": 30246,
+          "elapsedMs": 3801.329624839127,
+          "usage": {
+            "prompt_tokens": 6430,
+            "total_tokens": 6718,
+            "completion_tokens": 288,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 6430
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 39
+            }
+          },
+          "action": "result = ui.act(\"select\", \"priority\", \"high\")"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "select priority from current item urgency",
+          "inputBytes": 31010,
+          "elapsedMs": 3575.680833309889,
+          "usage": {
+            "prompt_tokens": 6586,
+            "total_tokens": 6848,
+            "completion_tokens": 262,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 6586
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 26
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "save current item and confirm result",
+          "inputBytes": 30411,
+          "elapsedMs": 3324.587875045836,
+          "usage": {
+            "prompt_tokens": 6470,
+            "total_tokens": 6735,
+            "completion_tokens": 265,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 6470
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 21
+            }
+          },
+          "action": "result = ui.act(\"click\", \"save\")"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "save current item and confirm result",
+          "inputBytes": 31175,
+          "elapsedMs": 3151.9215828739107,
+          "usage": {
+            "prompt_tokens": 6631,
+            "total_tokens": 6893,
+            "completion_tokens": 262,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 6631
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 18
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "for each item in items:",
+          "inputBytes": 30685,
+          "elapsedMs": 4634.141582995653,
+          "usage": {
+            "prompt_tokens": 6537,
+            "total_tokens": 6882,
+            "completion_tokens": 345,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 6537
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 84
+            }
+          },
+          "action": "item = ui.next_item()"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "for each item in items:",
+          "inputBytes": 31179,
+          "elapsedMs": 3398.088791873306,
+          "usage": {
+            "prompt_tokens": 6627,
+            "total_tokens": 6892,
+            "completion_tokens": 265,
+            "prompt_tokens_details": {
+              "cached_tokens": 5120,
+              "text_tokens": 6627
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 29
+            }
+          },
+          "action": "break"
+        }
+      ],
+      "upstreamCommit": "ef5e2998ac2defa86e0dc4c13e7e00d595e1e7cf",
+      "count": 1,
+      "repeat": 1,
+      "actions": 4,
+      "passed": true,
+      "completed": 1,
+      "totalWallMs": 51407.42075,
+      "modelCalls": 14,
+      "usageKnown": true,
+      "inputTokens": 88916,
+      "outputTokens": 3572,
+      "actionQueries": 7,
+      "controlQueries": 7,
+      "records": {
+        "T001": {
+          "id": "T001",
+          "owner": "尹同学",
+          "priority": "high",
+          "commits": 1
+        }
+      }
+    },
+    {
+      "variant": "local",
+      "driver": "llm",
+      "status": "completed",
+      "error": null,
+      "wallMs": 23153.346166945994,
+      "trace": [
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "for each item in items:",
+          "inputBytes": 28329,
+          "elapsedMs": 3973.408750258386,
+          "usage": {
+            "prompt_tokens": 5891,
+            "total_tokens": 6116,
+            "completion_tokens": 225,
+            "prompt_tokens_details": {
+              "cached_tokens": 5888,
+              "text_tokens": 5891
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 72
+            }
+          },
+          "action": "item = ui.next_item()"
+        },
+        {
+          "event": "localControl",
+          "line": "for each item in items:"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "if item is enabled:",
+          "inputBytes": 28707,
+          "elapsedMs": 2718.3559159748256,
+          "usage": {
+            "prompt_tokens": 5983,
+            "total_tokens": 6151,
+            "completion_tokens": 168,
+            "prompt_tokens_details": {
+              "cached_tokens": 5632,
+              "text_tokens": 5983
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 25
+            }
+          },
+          "action": "judge = item['enabled']"
+        },
+        {
+          "event": "localControl",
+          "line": "if item is enabled:"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "open current item in browser",
+          "inputBytes": 28548,
+          "elapsedMs": 3912.3912076465786,
+          "usage": {
+            "prompt_tokens": 5955,
+            "total_tokens": 6171,
+            "completion_tokens": 216,
+            "prompt_tokens_details": {
+              "cached_tokens": 5632,
+              "text_tokens": 5955
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 32
+            }
+          },
+          "action": "result = ui.act(\"click\", \"open-T001\")"
+        },
+        {
+          "event": "localControl",
+          "line": "open current item in browser"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "fill current item owner",
+          "inputBytes": 29785,
+          "elapsedMs": 2739.0923746861517,
+          "usage": {
+            "prompt_tokens": 6316,
+            "total_tokens": 6485,
+            "completion_tokens": 169,
+            "prompt_tokens_details": {
+              "cached_tokens": 5888,
+              "text_tokens": 6316
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 21
+            }
+          },
+          "action": "result = ui.act(\"fill\", \"owner\", \"尹同学\")"
+        },
+        {
+          "event": "localControl",
+          "line": "fill current item owner"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "select priority from current item urgency",
+          "inputBytes": 29929,
+          "elapsedMs": 3139.6532501094043,
+          "usage": {
+            "prompt_tokens": 6347,
+            "total_tokens": 6577,
+            "completion_tokens": 230,
+            "prompt_tokens_details": {
+              "cached_tokens": 6144,
+              "text_tokens": 6347
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 13
+            }
+          },
+          "action": "result = ui.act(\"select\", \"priority\", \"high\")"
+        },
+        {
+          "event": "localControl",
+          "line": "select priority from current item urgency"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "save current item and confirm result",
+          "inputBytes": 30046,
+          "elapsedMs": 2880.3485417738557,
+          "usage": {
+            "prompt_tokens": 6374,
+            "total_tokens": 6556,
+            "completion_tokens": 182,
+            "prompt_tokens_details": {
+              "cached_tokens": 6144,
+              "text_tokens": 6374
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 37
+            }
+          },
+          "action": "result = ui.act(\"click\", \"save\")"
+        },
+        {
+          "event": "localControl",
+          "line": "save current item and confirm result"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "for each item in items:",
+          "inputBytes": 30329,
+          "elapsedMs": 3251.876417081803,
+          "usage": {
+            "prompt_tokens": 6441,
+            "total_tokens": 6681,
+            "completion_tokens": 240,
+            "prompt_tokens_details": {
+              "cached_tokens": 6144,
+              "text_tokens": 6441
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 89
+            }
+          },
+          "action": "item = ui.next_item()"
+        },
+        {
+          "event": "localControl",
+          "line": "for each item in items:"
+        }
+      ],
+      "upstreamCommit": "ef5e2998ac2defa86e0dc4c13e7e00d595e1e7cf",
+      "count": 1,
+      "repeat": 1,
+      "actions": 4,
+      "passed": true,
+      "completed": 1,
+      "totalWallMs": 23518.842542,
+      "modelCalls": 7,
+      "usageKnown": true,
+      "inputTokens": 43307,
+      "outputTokens": 1430,
+      "actionQueries": 7,
+      "controlQueries": 0,
+      "records": {
+        "T001": {
+          "id": "T001",
+          "owner": "尹同学",
+          "priority": "high",
+          "commits": 1
+        }
+      }
+    },
+    {
+      "variant": "local",
+      "driver": "llm",
+      "status": "completed",
+      "error": null,
+      "wallMs": 65302.41341609508,
+      "trace": [
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "for each item in items:",
+          "inputBytes": 28807,
+          "elapsedMs": 3083.138959016651,
+          "usage": {
+            "prompt_tokens": 6049,
+            "total_tokens": 6257,
+            "completion_tokens": 208,
+            "prompt_tokens_details": {
+              "cached_tokens": 5120,
+              "text_tokens": 6049
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 26
+            }
+          },
+          "action": "item = ui.next_item()"
+        },
+        {
+          "event": "localControl",
+          "line": "for each item in items:"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "if item is enabled:",
+          "inputBytes": 29185,
+          "elapsedMs": 3450.81075001508,
+          "usage": {
+            "prompt_tokens": 6141,
+            "total_tokens": 6353,
+            "completion_tokens": 212,
+            "prompt_tokens_details": {
+              "cached_tokens": 5120,
+              "text_tokens": 6141
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 44
+            }
+          },
+          "action": "judge = item['enabled']"
+        },
+        {
+          "event": "localControl",
+          "line": "if item is enabled:"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "open current item in browser",
+          "inputBytes": 29026,
+          "elapsedMs": 3413.707749918103,
+          "usage": {
+            "prompt_tokens": 6113,
+            "total_tokens": 6356,
+            "completion_tokens": 243,
+            "prompt_tokens_details": {
+              "cached_tokens": 5120,
+              "text_tokens": 6113
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 33
+            }
+          },
+          "action": "result = ui.act(\"click\", \"open-T001\")"
+        },
+        {
+          "event": "localControl",
+          "line": "open current item in browser"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "fill current item owner",
+          "inputBytes": 30509,
+          "elapsedMs": 2750.790833029896,
+          "usage": {
+            "prompt_tokens": 6562,
+            "total_tokens": 6741,
+            "completion_tokens": 179,
+            "prompt_tokens_details": {
+              "cached_tokens": 5120,
+              "text_tokens": 6562
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 18
+            }
+          },
+          "action": "result = ui.act(\"fill\", \"owner\", \"尹同学\")"
+        },
+        {
+          "event": "localControl",
+          "line": "fill current item owner"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "select priority from current item urgency",
+          "inputBytes": 30653,
+          "elapsedMs": 3456.9724169559777,
+          "usage": {
+            "prompt_tokens": 6593,
+            "total_tokens": 6824,
+            "completion_tokens": 231,
+            "prompt_tokens_details": {
+              "cached_tokens": 5120,
+              "text_tokens": 6593
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 50
+            }
+          },
+          "action": "result = ui.act(\"select\", \"priority\", \"high\")"
+        },
+        {
+          "event": "localControl",
+          "line": "select priority from current item urgency"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "save current item and confirm result",
+          "inputBytes": 30770,
+          "elapsedMs": 2855.265749618411,
+          "usage": {
+            "prompt_tokens": 6620,
+            "total_tokens": 6813,
+            "completion_tokens": 193,
+            "prompt_tokens_details": {
+              "cached_tokens": 5120,
+              "text_tokens": 6620
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 35
+            }
+          },
+          "action": "result = ui.act(\"click\", \"save\")"
+        },
+        {
+          "event": "localControl",
+          "line": "save current item and confirm result"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "for each item in items:",
+          "inputBytes": 31053,
+          "elapsedMs": 3587.3895003460348,
+          "usage": {
+            "prompt_tokens": 6687,
+            "total_tokens": 6909,
+            "completion_tokens": 222,
+            "prompt_tokens_details": {
+              "cached_tokens": 5120,
+              "text_tokens": 6687
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 32
+            }
+          },
+          "action": "item = ui.next_item()"
+        },
+        {
+          "event": "localControl",
+          "line": "for each item in items:"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "if item is enabled:",
+          "inputBytes": 30973,
+          "elapsedMs": 3034.6147920936346,
+          "usage": {
+            "prompt_tokens": 6660,
+            "total_tokens": 6880,
+            "completion_tokens": 220,
+            "prompt_tokens_details": {
+              "cached_tokens": 5120,
+              "text_tokens": 6660
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 44
+            }
+          },
+          "action": "judge = item['enabled']"
+        },
+        {
+          "event": "localControl",
+          "line": "if item is enabled:"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "open current item in browser",
+          "inputBytes": 30828,
+          "elapsedMs": 3329.3248750269413,
+          "usage": {
+            "prompt_tokens": 6636,
+            "total_tokens": 6857,
+            "completion_tokens": 221,
+            "prompt_tokens_details": {
+              "cached_tokens": 5120,
+              "text_tokens": 6636
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 33
+            }
+          },
+          "action": "result = ui.act(\"click\", \"open-T002\")"
+        },
+        {
+          "event": "localControl",
+          "line": "open current item in browser"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "fill current item owner",
+          "inputBytes": 30872,
+          "elapsedMs": 2592.329458799213,
+          "usage": {
+            "prompt_tokens": 6647,
+            "total_tokens": 6847,
+            "completion_tokens": 200,
+            "prompt_tokens_details": {
+              "cached_tokens": 5120,
+              "text_tokens": 6647
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 40
+            }
+          },
+          "action": "result = ui.act(\"fill\", \"owner\", \"王同学\")"
+        },
+        {
+          "event": "localControl",
+          "line": "fill current item owner"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "select priority from current item urgency",
+          "inputBytes": 31034,
+          "elapsedMs": 3246.9451250508428,
+          "usage": {
+            "prompt_tokens": 6679,
+            "total_tokens": 6877,
+            "completion_tokens": 198,
+            "prompt_tokens_details": {
+              "cached_tokens": 5120,
+              "text_tokens": 6679
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 26
+            }
+          },
+          "action": "result = ui.act(\"select\", \"priority\", \"normal\")"
+        },
+        {
+          "event": "localControl",
+          "line": "select priority from current item urgency"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "save current item and confirm result",
+          "inputBytes": 31137,
+          "elapsedMs": 2990.4181668534875,
+          "usage": {
+            "prompt_tokens": 6703,
+            "total_tokens": 6929,
+            "completion_tokens": 226,
+            "prompt_tokens_details": {
+              "cached_tokens": 5120,
+              "text_tokens": 6703
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 19
+            }
+          },
+          "action": "result = ui.act(\"click\", \"save\")"
+        },
+        {
+          "event": "localControl",
+          "line": "save current item and confirm result"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "for each item in items:",
+          "inputBytes": 31252,
+          "elapsedMs": 3534.18149985373,
+          "usage": {
+            "prompt_tokens": 6740,
+            "total_tokens": 6972,
+            "completion_tokens": 232,
+            "prompt_tokens_details": {
+              "cached_tokens": 5120,
+              "text_tokens": 6740
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 52
+            }
+          },
+          "action": "item = ui.next_item()"
+        },
+        {
+          "event": "localControl",
+          "line": "for each item in items:"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "if item is enabled:",
+          "inputBytes": 31021,
+          "elapsedMs": 3202.5951254181564,
+          "usage": {
+            "prompt_tokens": 6676,
+            "total_tokens": 6958,
+            "completion_tokens": 282,
+            "prompt_tokens_details": {
+              "cached_tokens": 5120,
+              "text_tokens": 6676
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 57
+            }
+          },
+          "action": "judge = item['enabled']"
+        },
+        {
+          "event": "localControl",
+          "line": "if item is enabled:"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "open current item in browser",
+          "inputBytes": 30876,
+          "elapsedMs": 3282.254207879305,
+          "usage": {
+            "prompt_tokens": 6652,
+            "total_tokens": 6899,
+            "completion_tokens": 247,
+            "prompt_tokens_details": {
+              "cached_tokens": 5120,
+              "text_tokens": 6652
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 36
+            }
+          },
+          "action": "result = ui.act(\"click\", \"open-T003\")"
+        },
+        {
+          "event": "localControl",
+          "line": "open current item in browser"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "fill current item owner",
+          "inputBytes": 30916,
+          "elapsedMs": 4527.462541591376,
+          "usage": {
+            "prompt_tokens": 6663,
+            "total_tokens": 6924,
+            "completion_tokens": 261,
+            "prompt_tokens_details": {
+              "cached_tokens": 5120,
+              "text_tokens": 6663
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 44
+            }
+          },
+          "action": "result = ui.act(\"fill\", \"owner\", \"潘同学\")"
+        },
+        {
+          "event": "localControl",
+          "line": "fill current item owner"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "select priority from current item urgency",
+          "inputBytes": 31080,
+          "elapsedMs": 3409.2040420509875,
+          "usage": {
+            "prompt_tokens": 6695,
+            "total_tokens": 6910,
+            "completion_tokens": 215,
+            "prompt_tokens_details": {
+              "cached_tokens": 5120,
+              "text_tokens": 6695
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 49
+            }
+          },
+          "action": "result = ui.act(\"select\", \"priority\", \"normal\")"
+        },
+        {
+          "event": "localControl",
+          "line": "select priority from current item urgency"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "save current item and confirm result",
+          "inputBytes": 31181,
+          "elapsedMs": 3392.557749990374,
+          "usage": {
+            "prompt_tokens": 6719,
+            "total_tokens": 6927,
+            "completion_tokens": 208,
+            "prompt_tokens_details": {
+              "cached_tokens": 5120,
+              "text_tokens": 6719
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 35
+            }
+          },
+          "action": "result = ui.act(\"click\", \"save\")"
+        },
+        {
+          "event": "localControl",
+          "line": "save current item and confirm result"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "for each item in items:",
+          "inputBytes": 31296,
+          "elapsedMs": 4564.910833723843,
+          "usage": {
+            "prompt_tokens": 6756,
+            "total_tokens": 7011,
+            "completion_tokens": 255,
+            "prompt_tokens_details": {
+              "cached_tokens": 5120,
+              "text_tokens": 6756
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 93
+            }
+          },
+          "action": "item = ui.next_item()"
+        },
+        {
+          "event": "localControl",
+          "line": "for each item in items:"
+        }
+      ],
+      "upstreamCommit": "ef5e2998ac2defa86e0dc4c13e7e00d595e1e7cf",
+      "count": 3,
+      "repeat": 1,
+      "actions": 12,
+      "passed": true,
+      "completed": 3,
+      "totalWallMs": 65674.789833,
+      "modelCalls": 19,
+      "usageKnown": true,
+      "inputTokens": 124991,
+      "outputTokens": 4253,
+      "actionQueries": 19,
+      "controlQueries": 0,
+      "records": {
+        "T001": {
+          "id": "T001",
+          "owner": "尹同学",
+          "priority": "high",
+          "commits": 1
+        },
+        "T002": {
+          "id": "T002",
+          "owner": "王同学",
+          "priority": "normal",
+          "commits": 1
+        },
+        "T003": {
+          "id": "T003",
+          "owner": "潘同学",
+          "priority": "normal",
+          "commits": 1
+        }
+      }
+    },
+    {
+      "variant": "official",
+      "driver": "llm",
+      "status": "completed",
+      "error": null,
+      "wallMs": 143421.69220885262,
+      "trace": [
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "for each item in items:",
+          "inputBytes": 28807,
+          "elapsedMs": 3542.7366248331964,
+          "usage": {
+            "prompt_tokens": 6049,
+            "total_tokens": 6240,
+            "completion_tokens": 191,
+            "prompt_tokens_details": {
+              "cached_tokens": 5888,
+              "text_tokens": 6049
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 25
+            }
+          },
+          "action": "item = ui.next_item()"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "for each item in items:",
+          "inputBytes": 29941,
+          "elapsedMs": 3274.1621248424053,
+          "usage": {
+            "prompt_tokens": 6297,
+            "total_tokens": 6510,
+            "completion_tokens": 213,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 6297
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 30
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "if item is enabled:",
+          "inputBytes": 29331,
+          "elapsedMs": 3179.231584072113,
+          "usage": {
+            "prompt_tokens": 6184,
+            "total_tokens": 6402,
+            "completion_tokens": 218,
+            "prompt_tokens_details": {
+              "cached_tokens": 5888,
+              "text_tokens": 6184
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 28
+            }
+          },
+          "action": "judge = item['enabled']"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "if item is enabled:",
+          "inputBytes": 30036,
+          "elapsedMs": 3255.8923340402544,
+          "usage": {
+            "prompt_tokens": 6331,
+            "total_tokens": 6536,
+            "completion_tokens": 205,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 6331
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 12
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "open current item in browser",
+          "inputBytes": 29190,
+          "elapsedMs": 3134.5452088862658,
+          "usage": {
+            "prompt_tokens": 6160,
+            "total_tokens": 6410,
+            "completion_tokens": 250,
+            "prompt_tokens_details": {
+              "cached_tokens": 5888,
+              "text_tokens": 6160
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 38
+            }
+          },
+          "action": "result = ui.act('click', 'open-T001')"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "open current item in browser",
+          "inputBytes": 31326,
+          "elapsedMs": 2854.4963747262955,
+          "usage": {
+            "prompt_tokens": 6737,
+            "total_tokens": 6982,
+            "completion_tokens": 245,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 6737
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 31
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "fill current item owner",
+          "inputBytes": 30744,
+          "elapsedMs": 2808.3948749117553,
+          "usage": {
+            "prompt_tokens": 6629,
+            "total_tokens": 6855,
+            "completion_tokens": 226,
+            "prompt_tokens_details": {
+              "cached_tokens": 5632,
+              "text_tokens": 6629
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 17
+            }
+          },
+          "action": "result = ui.act('fill', 'owner', '尹同学')"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "fill current item owner",
+          "inputBytes": 31468,
+          "elapsedMs": 3260.040415916592,
+          "usage": {
+            "prompt_tokens": 6776,
+            "total_tokens": 7014,
+            "completion_tokens": 238,
+            "prompt_tokens_details": {
+              "cached_tokens": 5632,
+              "text_tokens": 6776
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 25
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "select priority from current item urgency",
+          "inputBytes": 30894,
+          "elapsedMs": 3657.2659160010517,
+          "usage": {
+            "prompt_tokens": 6664,
+            "total_tokens": 6954,
+            "completion_tokens": 290,
+            "prompt_tokens_details": {
+              "cached_tokens": 5632,
+              "text_tokens": 6664
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 41
+            }
+          },
+          "action": "result = ui.act('select', 'priority', 'high')"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "select priority from current item urgency",
+          "inputBytes": 31652,
+          "elapsedMs": 3904.2667909525335,
+          "usage": {
+            "prompt_tokens": 6822,
+            "total_tokens": 7099,
+            "completion_tokens": 277,
+            "prompt_tokens_details": {
+              "cached_tokens": 5632,
+              "text_tokens": 6822
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 23
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "save current item and confirm result",
+          "inputBytes": 31105,
+          "elapsedMs": 3769.947583321482,
+          "usage": {
+            "prompt_tokens": 6723,
+            "total_tokens": 7015,
+            "completion_tokens": 292,
+            "prompt_tokens_details": {
+              "cached_tokens": 5632,
+              "text_tokens": 6723
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 31
+            }
+          },
+          "action": "result = ui.act('click', 'save')"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "save current item and confirm result",
+          "inputBytes": 31865,
+          "elapsedMs": 3397.5943331606686,
+          "usage": {
+            "prompt_tokens": 6884,
+            "total_tokens": 7137,
+            "completion_tokens": 253,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 6884
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 22
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "for each item in items:",
+          "inputBytes": 31318,
+          "elapsedMs": 3284.5207918435335,
+          "usage": {
+            "prompt_tokens": 6772,
+            "total_tokens": 7071,
+            "completion_tokens": 299,
+            "prompt_tokens_details": {
+              "cached_tokens": 6400,
+              "text_tokens": 6772
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 52
+            }
+          },
+          "action": "item = ui.next_item()"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "for each item in items:",
+          "inputBytes": 31630,
+          "elapsedMs": 3969.4020417518914,
+          "usage": {
+            "prompt_tokens": 6815,
+            "total_tokens": 7107,
+            "completion_tokens": 292,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 6815
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 39
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "if item is enabled:",
+          "inputBytes": 31309,
+          "elapsedMs": 3672.10041731596,
+          "usage": {
+            "prompt_tokens": 6764,
+            "total_tokens": 7077,
+            "completion_tokens": 313,
+            "prompt_tokens_details": {
+              "cached_tokens": 6400,
+              "text_tokens": 6764
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 44
+            }
+          },
+          "action": "judge = item['enabled']"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "if item is enabled:",
+          "inputBytes": 31733,
+          "elapsedMs": 4389.668541029096,
+          "usage": {
+            "prompt_tokens": 6849,
+            "total_tokens": 7177,
+            "completion_tokens": 328,
+            "prompt_tokens_details": {
+              "cached_tokens": 5632,
+              "text_tokens": 6849
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 51
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "open current item in browser",
+          "inputBytes": 31194,
+          "elapsedMs": 4059.4418752007186,
+          "usage": {
+            "prompt_tokens": 6748,
+            "total_tokens": 7070,
+            "completion_tokens": 322,
+            "prompt_tokens_details": {
+              "cached_tokens": 5888,
+              "text_tokens": 6748
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 33
+            }
+          },
+          "action": "result = ui.act('click', 'open-T002')"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "open current item in browser",
+          "inputBytes": 31579,
+          "elapsedMs": 5852.721500210464,
+          "usage": {
+            "prompt_tokens": 6825,
+            "total_tokens": 7318,
+            "completion_tokens": 493,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 6825
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 231
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "fill current item owner",
+          "inputBytes": 31257,
+          "elapsedMs": 4042.9571247659624,
+          "usage": {
+            "prompt_tokens": 6768,
+            "total_tokens": 7087,
+            "completion_tokens": 319,
+            "prompt_tokens_details": {
+              "cached_tokens": 5632,
+              "text_tokens": 6768
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 41
+            }
+          },
+          "action": "result = ui.act('fill', 'owner', '王同学')"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "fill current item owner",
+          "inputBytes": 31665,
+          "elapsedMs": 3717.745792120695,
+          "usage": {
+            "prompt_tokens": 6845,
+            "total_tokens": 7123,
+            "completion_tokens": 278,
+            "prompt_tokens_details": {
+              "cached_tokens": 5632,
+              "text_tokens": 6845
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 21
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "select priority from current item urgency",
+          "inputBytes": 31422,
+          "elapsedMs": 4841.055584140122,
+          "usage": {
+            "prompt_tokens": 6803,
+            "total_tokens": 7107,
+            "completion_tokens": 304,
+            "prompt_tokens_details": {
+              "cached_tokens": 5632,
+              "text_tokens": 6803
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 30
+            }
+          },
+          "action": "result = ui.act('select', 'priority', 'normal')"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "select priority from current item urgency",
+          "inputBytes": 31778,
+          "elapsedMs": 3711.605416610837,
+          "usage": {
+            "prompt_tokens": 6872,
+            "total_tokens": 7176,
+            "completion_tokens": 304,
+            "prompt_tokens_details": {
+              "cached_tokens": 5632,
+              "text_tokens": 6872
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 37
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "save current item and confirm result",
+          "inputBytes": 31511,
+          "elapsedMs": 3331.711707636714,
+          "usage": {
+            "prompt_tokens": 6826,
+            "total_tokens": 7146,
+            "completion_tokens": 320,
+            "prompt_tokens_details": {
+              "cached_tokens": 5632,
+              "text_tokens": 6826
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 33
+            }
+          },
+          "action": "result = ui.act('click', 'save')"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "save current item and confirm result",
+          "inputBytes": 31959,
+          "elapsedMs": 3753.5306671634316,
+          "usage": {
+            "prompt_tokens": 6920,
+            "total_tokens": 7209,
+            "completion_tokens": 289,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 6920
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 29
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "for each item in items:",
+          "inputBytes": 31639,
+          "elapsedMs": 3568.45916621387,
+          "usage": {
+            "prompt_tokens": 6864,
+            "total_tokens": 7175,
+            "completion_tokens": 311,
+            "prompt_tokens_details": {
+              "cached_tokens": 6400,
+              "text_tokens": 6864
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 50
+            }
+          },
+          "action": "item = ui.next_item()"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "for each item in items:",
+          "inputBytes": 31750,
+          "elapsedMs": 4087.4490002170205,
+          "usage": {
+            "prompt_tokens": 6854,
+            "total_tokens": 7198,
+            "completion_tokens": 344,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 6854
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 66
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "if item is enabled:",
+          "inputBytes": 31430,
+          "elapsedMs": 3761.4029170945287,
+          "usage": {
+            "prompt_tokens": 6804,
+            "total_tokens": 7144,
+            "completion_tokens": 340,
+            "prompt_tokens_details": {
+              "cached_tokens": 6400,
+              "text_tokens": 6804
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 29
+            }
+          },
+          "action": "judge = item['enabled']"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "if item is enabled:",
+          "inputBytes": 31836,
+          "elapsedMs": 4118.643083143979,
+          "usage": {
+            "prompt_tokens": 6885,
+            "total_tokens": 7203,
+            "completion_tokens": 318,
+            "prompt_tokens_details": {
+              "cached_tokens": 5632,
+              "text_tokens": 6885
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 38
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "open current item in browser",
+          "inputBytes": 31285,
+          "elapsedMs": 3739.9143748916686,
+          "usage": {
+            "prompt_tokens": 6781,
+            "total_tokens": 7110,
+            "completion_tokens": 329,
+            "prompt_tokens_details": {
+              "cached_tokens": 5888,
+              "text_tokens": 6781
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 33
+            }
+          },
+          "action": "result = ui.act('click', 'open-T003')"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "open current item in browser",
+          "inputBytes": 31615,
+          "elapsedMs": 4198.447375092655,
+          "usage": {
+            "prompt_tokens": 6841,
+            "total_tokens": 7141,
+            "completion_tokens": 300,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 6841
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 27
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "fill current item owner",
+          "inputBytes": 31274,
+          "elapsedMs": 3739.462750032544,
+          "usage": {
+            "prompt_tokens": 6779,
+            "total_tokens": 7096,
+            "completion_tokens": 317,
+            "prompt_tokens_details": {
+              "cached_tokens": 5632,
+              "text_tokens": 6779
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 12
+            }
+          },
+          "action": "result = ui.act('fill', 'owner', '潘同学')"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "fill current item owner",
+          "inputBytes": 31682,
+          "elapsedMs": 3521.708167158067,
+          "usage": {
+            "prompt_tokens": 6856,
+            "total_tokens": 7134,
+            "completion_tokens": 278,
+            "prompt_tokens_details": {
+              "cached_tokens": 5632,
+              "text_tokens": 6856
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 20
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "select priority from current item urgency",
+          "inputBytes": 31426,
+          "elapsedMs": 4513.203249778599,
+          "usage": {
+            "prompt_tokens": 6808,
+            "total_tokens": 7103,
+            "completion_tokens": 295,
+            "prompt_tokens_details": {
+              "cached_tokens": 5632,
+              "text_tokens": 6808
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 27
+            }
+          },
+          "action": "result = ui.act('select', 'priority', 'normal')"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "select priority from current item urgency",
+          "inputBytes": 31780,
+          "elapsedMs": 3614.4775422289968,
+          "usage": {
+            "prompt_tokens": 6877,
+            "total_tokens": 7176,
+            "completion_tokens": 299,
+            "prompt_tokens_details": {
+              "cached_tokens": 5632,
+              "text_tokens": 6877
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 43
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "save current item and confirm result",
+          "inputBytes": 31520,
+          "elapsedMs": 3440.6927092932165,
+          "usage": {
+            "prompt_tokens": 6833,
+            "total_tokens": 7145,
+            "completion_tokens": 312,
+            "prompt_tokens_details": {
+              "cached_tokens": 5632,
+              "text_tokens": 6833
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 40
+            }
+          },
+          "action": "result = ui.act('click', 'save')"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "save current item and confirm result",
+          "inputBytes": 31968,
+          "elapsedMs": 3363.2506248541176,
+          "usage": {
+            "prompt_tokens": 6927,
+            "total_tokens": 7194,
+            "completion_tokens": 267,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 6927
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 22
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "for each item in items:",
+          "inputBytes": 31642,
+          "elapsedMs": 4354.143416043371,
+          "usage": {
+            "prompt_tokens": 6870,
+            "total_tokens": 7219,
+            "completion_tokens": 349,
+            "prompt_tokens_details": {
+              "cached_tokens": 6400,
+              "text_tokens": 6870
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 58
+            }
+          },
+          "action": "item = ui.next_item()"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "for each item in items:",
+          "inputBytes": 31998,
+          "elapsedMs": 3052.1476669237018,
+          "usage": {
+            "prompt_tokens": 6924,
+            "total_tokens": 7196,
+            "completion_tokens": 272,
+            "prompt_tokens_details": {
+              "cached_tokens": 5120,
+              "text_tokens": 6924
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 23
+            }
+          },
+          "action": "break"
+        }
+      ],
+      "upstreamCommit": "ef5e2998ac2defa86e0dc4c13e7e00d595e1e7cf",
+      "count": 3,
+      "repeat": 1,
+      "actions": 12,
+      "passed": true,
+      "completed": 3,
+      "totalWallMs": 143805.79224999997,
+      "modelCalls": 38,
+      "usageKnown": true,
+      "inputTokens": 255966,
+      "outputTokens": 11090,
+      "actionQueries": 19,
+      "controlQueries": 19,
+      "records": {
+        "T001": {
+          "id": "T001",
+          "owner": "尹同学",
+          "priority": "high",
+          "commits": 1
+        },
+        "T002": {
+          "id": "T002",
+          "owner": "王同学",
+          "priority": "normal",
+          "commits": 1
+        },
+        "T003": {
+          "id": "T003",
+          "owner": "潘同学",
+          "priority": "normal",
+          "commits": 1
+        }
+      }
+    },
+    {
+      "variant": "official",
+      "driver": "llm",
+      "status": "completed",
+      "error": null,
+      "wallMs": 279147.74595806375,
+      "trace": [
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "for each item in items:",
+          "inputBytes": 29524,
+          "elapsedMs": 3631.3980421982706,
+          "usage": {
+            "prompt_tokens": 6286,
+            "total_tokens": 6494,
+            "completion_tokens": 208,
+            "prompt_tokens_details": {
+              "cached_tokens": 5120,
+              "text_tokens": 6286
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 22
+            }
+          }
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "for each item in items:",
+          "inputBytes": 30496,
+          "elapsedMs": 4036.1548750661314,
+          "usage": {
+            "prompt_tokens": 6501,
+            "total_tokens": 6797,
+            "completion_tokens": 296,
+            "prompt_tokens_details": {
+              "cached_tokens": 6144,
+              "text_tokens": 6501
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 107
+            }
+          },
+          "action": "item = ui.next_item()"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "for each item in items:",
+          "inputBytes": 30676,
+          "elapsedMs": 3382.405834272504,
+          "usage": {
+            "prompt_tokens": 6553,
+            "total_tokens": 6776,
+            "completion_tokens": 223,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 6553
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 25
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "if item is enabled:",
+          "inputBytes": 30070,
+          "elapsedMs": 3470.575458370149,
+          "usage": {
+            "prompt_tokens": 6441,
+            "total_tokens": 6676,
+            "completion_tokens": 235,
+            "prompt_tokens_details": {
+              "cached_tokens": 5120,
+              "text_tokens": 6441
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 29
+            }
+          },
+          "action": "judge = item['enabled']"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "if item is enabled:",
+          "inputBytes": 30775,
+          "elapsedMs": 5337.20783283934,
+          "usage": {
+            "prompt_tokens": 6588,
+            "total_tokens": 6808,
+            "completion_tokens": 220,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 6588
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 14
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "open current item in browser",
+          "inputBytes": 29915,
+          "elapsedMs": 3016.0365840420127,
+          "usage": {
+            "prompt_tokens": 6414,
+            "total_tokens": 6651,
+            "completion_tokens": 237,
+            "prompt_tokens_details": {
+              "cached_tokens": 5120,
+              "text_tokens": 6414
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 22
+            }
+          },
+          "action": "result = ui.act(\"click\", \"open-T001\")"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "open current item in browser",
+          "inputBytes": 32375,
+          "elapsedMs": 2864.818582776934,
+          "usage": {
+            "prompt_tokens": 7113,
+            "total_tokens": 7360,
+            "completion_tokens": 247,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 7113
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 26
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "fill current item owner",
+          "inputBytes": 31855,
+          "elapsedMs": 3491.1694158799946,
+          "usage": {
+            "prompt_tokens": 7014,
+            "total_tokens": 7323,
+            "completion_tokens": 309,
+            "prompt_tokens_details": {
+              "cached_tokens": 5120,
+              "text_tokens": 7014
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 8
+            }
+          },
+          "action": "result = ui.act(\"fill\", \"owner\", \"尹同学\")"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "fill current item owner",
+          "inputBytes": 32633,
+          "elapsedMs": 3415.2232501655817,
+          "usage": {
+            "prompt_tokens": 7173,
+            "total_tokens": 7433,
+            "completion_tokens": 260,
+            "prompt_tokens_details": {
+              "cached_tokens": 5632,
+              "text_tokens": 7173
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 21
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "select priority from current item urgency",
+          "inputBytes": 32070,
+          "elapsedMs": 3244.5042920298874,
+          "usage": {
+            "prompt_tokens": 7063,
+            "total_tokens": 7334,
+            "completion_tokens": 271,
+            "prompt_tokens_details": {
+              "cached_tokens": 5120,
+              "text_tokens": 7063
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 19
+            }
+          },
+          "action": "result = ui.act(\"select\", \"priority\", \"high\")"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "select priority from current item urgency",
+          "inputBytes": 32760,
+          "elapsedMs": 3840.6201670877635,
+          "usage": {
+            "prompt_tokens": 7203,
+            "total_tokens": 7495,
+            "completion_tokens": 292,
+            "prompt_tokens_details": {
+              "cached_tokens": 5888,
+              "text_tokens": 7203
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 31
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "save current item and confirm result",
+          "inputBytes": 32232,
+          "elapsedMs": 4125.833875034004,
+          "usage": {
+            "prompt_tokens": 7104,
+            "total_tokens": 7446,
+            "completion_tokens": 342,
+            "prompt_tokens_details": {
+              "cached_tokens": 5120,
+              "text_tokens": 7104
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 44
+            }
+          },
+          "action": "result = ui.act(\"click\", \"save\")"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "save current item and confirm result",
+          "inputBytes": 33062,
+          "elapsedMs": 4561.567083932459,
+          "usage": {
+            "prompt_tokens": 7286,
+            "total_tokens": 7554,
+            "completion_tokens": 268,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 7286
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 23
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "for each item in items:",
+          "inputBytes": 32431,
+          "elapsedMs": 3706.157125066966,
+          "usage": {
+            "prompt_tokens": 7163,
+            "total_tokens": 7468,
+            "completion_tokens": 305,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 7163
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 36
+            }
+          },
+          "action": "item = ui.next_item()"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "for each item in items:",
+          "inputBytes": 32743,
+          "elapsedMs": 4005.555707961321,
+          "usage": {
+            "prompt_tokens": 7206,
+            "total_tokens": 7538,
+            "completion_tokens": 332,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 7206
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 57
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "if item is enabled:",
+          "inputBytes": 32427,
+          "elapsedMs": 3829.584250226617,
+          "usage": {
+            "prompt_tokens": 7157,
+            "total_tokens": 7513,
+            "completion_tokens": 356,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 7157
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 49
+            }
+          },
+          "action": "judge = item['enabled']"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "if item is enabled:",
+          "inputBytes": 32833,
+          "elapsedMs": 3952.0062496885657,
+          "usage": {
+            "prompt_tokens": 7238,
+            "total_tokens": 7581,
+            "completion_tokens": 343,
+            "prompt_tokens_details": {
+              "cached_tokens": 5888,
+              "text_tokens": 7238
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 60
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "open current item in browser",
+          "inputBytes": 32286,
+          "elapsedMs": 3510.855999775231,
+          "usage": {
+            "prompt_tokens": 7134,
+            "total_tokens": 7479,
+            "completion_tokens": 345,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 7134
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 39
+            }
+          },
+          "action": "result = ui.act(\"click\", \"open-T002\")"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "open current item in browser",
+          "inputBytes": 32674,
+          "elapsedMs": 3609.405458904803,
+          "usage": {
+            "prompt_tokens": 7207,
+            "total_tokens": 7544,
+            "completion_tokens": 337,
+            "prompt_tokens_details": {
+              "cached_tokens": 5632,
+              "text_tokens": 7207
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 53
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "fill current item owner",
+          "inputBytes": 32373,
+          "elapsedMs": 3455.6428333744407,
+          "usage": {
+            "prompt_tokens": 7156,
+            "total_tokens": 7522,
+            "completion_tokens": 366,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 7156
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 16
+            }
+          },
+          "action": "result = ui.act(\"fill\", \"owner\", \"王同学\")"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "fill current item owner",
+          "inputBytes": 32785,
+          "elapsedMs": 3528.7973331287503,
+          "usage": {
+            "prompt_tokens": 7234,
+            "total_tokens": 7532,
+            "completion_tokens": 298,
+            "prompt_tokens_details": {
+              "cached_tokens": 5888,
+              "text_tokens": 7234
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 20
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "select priority from current item urgency",
+          "inputBytes": 32541,
+          "elapsedMs": 3302.3374998010695,
+          "usage": {
+            "prompt_tokens": 7191,
+            "total_tokens": 7533,
+            "completion_tokens": 342,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 7191
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 45
+            }
+          },
+          "action": "result = ui.act(\"select\", \"priority\", \"normal\")"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "select priority from current item urgency",
+          "inputBytes": 32895,
+          "elapsedMs": 3287.88729198277,
+          "usage": {
+            "prompt_tokens": 7260,
+            "total_tokens": 7571,
+            "completion_tokens": 311,
+            "prompt_tokens_details": {
+              "cached_tokens": 5888,
+              "text_tokens": 7260
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 28
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "save current item and confirm result",
+          "inputBytes": 32632,
+          "elapsedMs": 3574.7250840067863,
+          "usage": {
+            "prompt_tokens": 7214,
+            "total_tokens": 7567,
+            "completion_tokens": 353,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 7214
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 37
+            }
+          },
+          "action": "result = ui.act(\"click\", \"save\")"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "save current item and confirm result",
+          "inputBytes": 33137,
+          "elapsedMs": 3723.2803753577173,
+          "usage": {
+            "prompt_tokens": 7322,
+            "total_tokens": 7662,
+            "completion_tokens": 340,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 7322
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 24
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "for each item in items:",
+          "inputBytes": 32734,
+          "elapsedMs": 4251.998167019337,
+          "usage": {
+            "prompt_tokens": 7244,
+            "total_tokens": 7599,
+            "completion_tokens": 355,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 7244
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 53
+            }
+          },
+          "action": "item = ui.next_item()"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "for each item in items:",
+          "inputBytes": 32966,
+          "elapsedMs": 4049.388499930501,
+          "usage": {
+            "prompt_tokens": 7268,
+            "total_tokens": 7640,
+            "completion_tokens": 372,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 7268
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 49
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "if item is enabled:",
+          "inputBytes": 32662,
+          "elapsedMs": 3910.904540680349,
+          "usage": {
+            "prompt_tokens": 7221,
+            "total_tokens": 7591,
+            "completion_tokens": 370,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 7221
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 38
+            }
+          },
+          "action": "judge = item['enabled']"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "if item is enabled:",
+          "inputBytes": 33068,
+          "elapsedMs": 4427.662499714643,
+          "usage": {
+            "prompt_tokens": 7302,
+            "total_tokens": 7684,
+            "completion_tokens": 382,
+            "prompt_tokens_details": {
+              "cached_tokens": 5888,
+              "text_tokens": 7302
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 20
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "open current item in browser",
+          "inputBytes": 32583,
+          "elapsedMs": 4585.811874829233,
+          "usage": {
+            "prompt_tokens": 7213,
+            "total_tokens": 7650,
+            "completion_tokens": 437,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 7213
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 16
+            }
+          },
+          "action": "result = ui.act(\"click\", \"open-T003\")"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "open current item in browser",
+          "inputBytes": 32913,
+          "elapsedMs": 4016.84133335948,
+          "usage": {
+            "prompt_tokens": 7273,
+            "total_tokens": 7649,
+            "completion_tokens": 376,
+            "prompt_tokens_details": {
+              "cached_tokens": 5632,
+              "text_tokens": 7273
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 46
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "fill current item owner",
+          "inputBytes": 32623,
+          "elapsedMs": 3541.455125436187,
+          "usage": {
+            "prompt_tokens": 7225,
+            "total_tokens": 7591,
+            "completion_tokens": 366,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 7225
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 22
+            }
+          },
+          "action": "result = ui.act(\"fill\", \"owner\", \"潘同学\")"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "fill current item owner",
+          "inputBytes": 33035,
+          "elapsedMs": 3511.4119173958898,
+          "usage": {
+            "prompt_tokens": 7303,
+            "total_tokens": 7664,
+            "completion_tokens": 361,
+            "prompt_tokens_details": {
+              "cached_tokens": 5888,
+              "text_tokens": 7303
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 25
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "select priority from current item urgency",
+          "inputBytes": 32793,
+          "elapsedMs": 3665.5930830165744,
+          "usage": {
+            "prompt_tokens": 7260,
+            "total_tokens": 7659,
+            "completion_tokens": 399,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 7260
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 48
+            }
+          },
+          "action": "result = ui.act(\"select\", \"priority\", \"normal\")"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "select priority from current item urgency",
+          "inputBytes": 33151,
+          "elapsedMs": 3637.1602080762386,
+          "usage": {
+            "prompt_tokens": 7330,
+            "total_tokens": 7705,
+            "completion_tokens": 375,
+            "prompt_tokens_details": {
+              "cached_tokens": 5888,
+              "text_tokens": 7330
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 45
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "save current item and confirm result",
+          "inputBytes": 32879,
+          "elapsedMs": 3821.0054580122232,
+          "usage": {
+            "prompt_tokens": 7282,
+            "total_tokens": 7668,
+            "completion_tokens": 386,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 7282
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 37
+            }
+          },
+          "action": "result = ui.act(\"click\", \"save\")"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "save current item and confirm result",
+          "inputBytes": 33327,
+          "elapsedMs": 4083.8441252708435,
+          "usage": {
+            "prompt_tokens": 7376,
+            "total_tokens": 7712,
+            "completion_tokens": 336,
+            "prompt_tokens_details": {
+              "cached_tokens": 5632,
+              "text_tokens": 7376
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 24
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "for each item in items:",
+          "inputBytes": 32921,
+          "elapsedMs": 3928.0735002830625,
+          "usage": {
+            "prompt_tokens": 7297,
+            "total_tokens": 7665,
+            "completion_tokens": 368,
+            "prompt_tokens_details": {
+              "cached_tokens": 5632,
+              "text_tokens": 7297
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 24
+            }
+          },
+          "action": "item = ui.next_item()"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "for each item in items:",
+          "inputBytes": 33081,
+          "elapsedMs": 5325.966791715473,
+          "usage": {
+            "prompt_tokens": 7303,
+            "total_tokens": 7824,
+            "completion_tokens": 521,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 7303
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 162
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "if item is enabled:",
+          "inputBytes": 32792,
+          "elapsedMs": 4617.3933749087155,
+          "usage": {
+            "prompt_tokens": 7264,
+            "total_tokens": 7676,
+            "completion_tokens": 412,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 7264
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 37
+            }
+          },
+          "action": "judge = item['enabled']"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "if item is enabled:",
+          "inputBytes": 33198,
+          "elapsedMs": 4890.327000059187,
+          "usage": {
+            "prompt_tokens": 7345,
+            "total_tokens": 7760,
+            "completion_tokens": 415,
+            "prompt_tokens_details": {
+              "cached_tokens": 5888,
+              "text_tokens": 7345
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 55
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "open current item in browser",
+          "inputBytes": 32640,
+          "elapsedMs": 3991.4346667937934,
+          "usage": {
+            "prompt_tokens": 7237,
+            "total_tokens": 7655,
+            "completion_tokens": 418,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 7237
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 32
+            }
+          },
+          "action": "result = ui.act(\"click\", \"open-T004\")"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "open current item in browser",
+          "inputBytes": 32970,
+          "elapsedMs": 3853.6222078837454,
+          "usage": {
+            "prompt_tokens": 7297,
+            "total_tokens": 7679,
+            "completion_tokens": 382,
+            "prompt_tokens_details": {
+              "cached_tokens": 5632,
+              "text_tokens": 7297
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 36
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "fill current item owner",
+          "inputBytes": 32665,
+          "elapsedMs": 3305.652417242527,
+          "usage": {
+            "prompt_tokens": 7243,
+            "total_tokens": 7619,
+            "completion_tokens": 376,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 7243
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 12
+            }
+          },
+          "action": "result = ui.act(\"fill\", \"owner\", \"尹同学\")"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "fill current item owner",
+          "inputBytes": 33077,
+          "elapsedMs": 3552.4731250479817,
+          "usage": {
+            "prompt_tokens": 7321,
+            "total_tokens": 7692,
+            "completion_tokens": 371,
+            "prompt_tokens_details": {
+              "cached_tokens": 5888,
+              "text_tokens": 7321
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 30
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "select priority from current item urgency",
+          "inputBytes": 32833,
+          "elapsedMs": 4207.244792021811,
+          "usage": {
+            "prompt_tokens": 7277,
+            "total_tokens": 7740,
+            "completion_tokens": 463,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 7277
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 16
+            }
+          },
+          "action": "result = ui.act(\"select\", \"priority\", \"high\")"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "select priority from current item urgency",
+          "inputBytes": 33185,
+          "elapsedMs": 6914.1192911192775,
+          "usage": {
+            "prompt_tokens": 7347,
+            "total_tokens": 7837,
+            "completion_tokens": 490,
+            "prompt_tokens_details": {
+              "cached_tokens": 5888,
+              "text_tokens": 7347
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 151
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "save current item and confirm result",
+          "inputBytes": 32910,
+          "elapsedMs": 8257.958292029798,
+          "usage": {
+            "prompt_tokens": 7299,
+            "total_tokens": 7693,
+            "completion_tokens": 394,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 7299
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 35
+            }
+          },
+          "action": "result = ui.act(\"click\", \"save\")"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "save current item and confirm result",
+          "inputBytes": 33358,
+          "elapsedMs": 3730.77500006184,
+          "usage": {
+            "prompt_tokens": 7393,
+            "total_tokens": 7757,
+            "completion_tokens": 364,
+            "prompt_tokens_details": {
+              "cached_tokens": 5632,
+              "text_tokens": 7393
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 21
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "for each item in items:",
+          "inputBytes": 33025,
+          "elapsedMs": 3974.0651668980718,
+          "usage": {
+            "prompt_tokens": 7335,
+            "total_tokens": 7751,
+            "completion_tokens": 416,
+            "prompt_tokens_details": {
+              "cached_tokens": 5632,
+              "text_tokens": 7335
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 32
+            }
+          },
+          "action": "item = ui.next_item()"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "for each item in items:",
+          "inputBytes": 33266,
+          "elapsedMs": 5297.158292029053,
+          "usage": {
+            "prompt_tokens": 7361,
+            "total_tokens": 7922,
+            "completion_tokens": 561,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 7361
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 178
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "if item is enabled:",
+          "inputBytes": 32895,
+          "elapsedMs": 4100.957666058093,
+          "usage": {
+            "prompt_tokens": 7293,
+            "total_tokens": 7726,
+            "completion_tokens": 433,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 7293
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 42
+            }
+          },
+          "action": "judge = item['enabled']"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "if item is enabled:",
+          "inputBytes": 33302,
+          "elapsedMs": 3829.536583274603,
+          "usage": {
+            "prompt_tokens": 7374,
+            "total_tokens": 7788,
+            "completion_tokens": 414,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 7374
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 43
+            }
+          },
+          "action": "break"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "for each item in items:",
+          "inputBytes": 33100,
+          "elapsedMs": 4098.932791966945,
+          "usage": {
+            "prompt_tokens": 7352,
+            "total_tokens": 7791,
+            "completion_tokens": 439,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 7352
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 61
+            }
+          },
+          "action": "item = ui.next_item()"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "for each item in items:",
+          "inputBytes": 33257,
+          "elapsedMs": 5878.26079223305,
+          "usage": {
+            "prompt_tokens": 7357,
+            "total_tokens": 7830,
+            "completion_tokens": 473,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 7357
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 78
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "if item is enabled:",
+          "inputBytes": 32952,
+          "elapsedMs": 5124.459333252162,
+          "usage": {
+            "prompt_tokens": 7310,
+            "total_tokens": 7745,
+            "completion_tokens": 435,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 7310
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 31
+            }
+          },
+          "action": "judge = item['enabled']"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "if item is enabled:",
+          "inputBytes": 33357,
+          "elapsedMs": 5162.833374924958,
+          "usage": {
+            "prompt_tokens": 7391,
+            "total_tokens": 7897,
+            "completion_tokens": 506,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 7391
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 121
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "open current item in browser",
+          "inputBytes": 32810,
+          "elapsedMs": 4002.0990413613617,
+          "usage": {
+            "prompt_tokens": 7287,
+            "total_tokens": 7721,
+            "completion_tokens": 434,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 7287
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 26
+            }
+          },
+          "action": "result = ui.act(\"click\", \"open-T006\")"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "open current item in browser",
+          "inputBytes": 33144,
+          "elapsedMs": 5783.7446252815425,
+          "usage": {
+            "prompt_tokens": 7347,
+            "total_tokens": 7931,
+            "completion_tokens": 584,
+            "prompt_tokens_details": {
+              "cached_tokens": 5632,
+              "text_tokens": 7347
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 193
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "fill current item owner",
+          "inputBytes": 32848,
+          "elapsedMs": 3856.696874834597,
+          "usage": {
+            "prompt_tokens": 7299,
+            "total_tokens": 7721,
+            "completion_tokens": 422,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 7299
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 36
+            }
+          },
+          "action": "result = ui.act(\"fill\", \"owner\", \"潘同学\")"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "fill current item owner",
+          "inputBytes": 33260,
+          "elapsedMs": 3732.610583305359,
+          "usage": {
+            "prompt_tokens": 7377,
+            "total_tokens": 7772,
+            "completion_tokens": 395,
+            "prompt_tokens_details": {
+              "cached_tokens": 5888,
+              "text_tokens": 7377
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 26
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "select priority from current item urgency",
+          "inputBytes": 33012,
+          "elapsedMs": 4110.191542189568,
+          "usage": {
+            "prompt_tokens": 7330,
+            "total_tokens": 7756,
+            "completion_tokens": 426,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 7330
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 31
+            }
+          },
+          "action": "result = ui.act(\"select\", \"priority\", \"normal\")"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "select priority from current item urgency",
+          "inputBytes": 33369,
+          "elapsedMs": 3704.135375097394,
+          "usage": {
+            "prompt_tokens": 7400,
+            "total_tokens": 7818,
+            "completion_tokens": 418,
+            "prompt_tokens_details": {
+              "cached_tokens": 5888,
+              "text_tokens": 7400
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 37
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "save current item and confirm result",
+          "inputBytes": 33094,
+          "elapsedMs": 3730.411082971841,
+          "usage": {
+            "prompt_tokens": 7350,
+            "total_tokens": 7766,
+            "completion_tokens": 416,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 7350
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 32
+            }
+          },
+          "action": "result = ui.act(\"click\", \"save\")"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "save current item and confirm result",
+          "inputBytes": 33542,
+          "elapsedMs": 5470.022250432521,
+          "usage": {
+            "prompt_tokens": 7444,
+            "total_tokens": 7884,
+            "completion_tokens": 440,
+            "prompt_tokens_details": {
+              "cached_tokens": 5632,
+              "text_tokens": 7444
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 31
+            }
+          },
+          "action": "continue"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "for each item in items:",
+          "inputBytes": 33300,
+          "elapsedMs": 4564.433582592756,
+          "usage": {
+            "prompt_tokens": 7412,
+            "total_tokens": 7897,
+            "completion_tokens": 485,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 7412
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 61
+            }
+          },
+          "action": "item = ui.next_item()"
+        },
+        {
+          "event": "query",
+          "mode": "WorkflowStatusUpdate",
+          "line": "for each item in items:",
+          "inputBytes": 33652,
+          "elapsedMs": 3927.4740829132497,
+          "usage": {
+            "prompt_tokens": 7465,
+            "total_tokens": 7894,
+            "completion_tokens": 429,
+            "prompt_tokens_details": {
+              "cached_tokens": 5376,
+              "text_tokens": 7465
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 21
+            }
+          },
+          "action": "break"
+        }
+      ],
+      "upstreamCommit": "ef5e2998ac2defa86e0dc4c13e7e00d595e1e7cf",
+      "count": 6,
+      "repeat": 1,
+      "actions": 20,
+      "passed": true,
+      "completed": 5,
+      "totalWallMs": 279532.07133299997,
+      "modelCalls": 67,
+      "usageKnown": true,
+      "inputTokens": 482625,
+      "outputTokens": 25051,
+      "actionQueries": 34,
+      "controlQueries": 33,
+      "records": {
+        "T001": {
+          "id": "T001",
+          "owner": "尹同学",
+          "priority": "high",
+          "commits": 1
+        },
+        "T002": {
+          "id": "T002",
+          "owner": "王同学",
+          "priority": "normal",
+          "commits": 1
+        },
+        "T003": {
+          "id": "T003",
+          "owner": "潘同学",
+          "priority": "normal",
+          "commits": 1
+        },
+        "T004": {
+          "id": "T004",
+          "owner": "尹同学",
+          "priority": "high",
+          "commits": 1
+        },
+        "T006": {
+          "id": "T006",
+          "owner": "潘同学",
+          "priority": "normal",
+          "commits": 1
+        }
+      }
+    },
+    {
+      "variant": "local",
+      "driver": "llm",
+      "status": "completed",
+      "error": null,
+      "wallMs": 115009.9042924121,
+      "trace": [
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "for each item in items:",
+          "inputBytes": 29524,
+          "elapsedMs": 3634.5809577032924,
+          "usage": {
+            "prompt_tokens": 6286,
+            "total_tokens": 6524,
+            "completion_tokens": 238,
+            "prompt_tokens_details": {
+              "cached_tokens": 6144,
+              "text_tokens": 6286
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 46
+            }
+          },
+          "action": "item = ui.next_item()"
+        },
+        {
+          "event": "localControl",
+          "line": "for each item in items:"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "if item is enabled:",
+          "inputBytes": 29902,
+          "elapsedMs": 4065.0838329456747,
+          "usage": {
+            "prompt_tokens": 6378,
+            "total_tokens": 6615,
+            "completion_tokens": 237,
+            "prompt_tokens_details": {
+              "cached_tokens": 6144,
+              "text_tokens": 6378
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 24
+            }
+          },
+          "action": "judge = item['enabled']"
+        },
+        {
+          "event": "localControl",
+          "line": "if item is enabled:"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "open current item in browser",
+          "inputBytes": 29743,
+          "elapsedMs": 3935.4488332755864,
+          "usage": {
+            "prompt_tokens": 6350,
+            "total_tokens": 6590,
+            "completion_tokens": 240,
+            "prompt_tokens_details": {
+              "cached_tokens": 6144,
+              "text_tokens": 6350
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 22
+            }
+          },
+          "action": "result = ui.act(\"click\", \"open-T001\")"
+        },
+        {
+          "event": "localControl",
+          "line": "open current item in browser"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "fill current item owner",
+          "inputBytes": 31595,
+          "elapsedMs": 3003.29583324492,
+          "usage": {
+            "prompt_tokens": 6931,
+            "total_tokens": 7141,
+            "completion_tokens": 210,
+            "prompt_tokens_details": {
+              "cached_tokens": 6656,
+              "text_tokens": 6931
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 22
+            }
+          },
+          "action": "result = ui.act(\"fill\", \"owner\", \"尹同学\")"
+        },
+        {
+          "event": "localControl",
+          "line": "fill current item owner"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "select priority from current item urgency",
+          "inputBytes": 31739,
+          "elapsedMs": 2816.310875117779,
+          "usage": {
+            "prompt_tokens": 6962,
+            "total_tokens": 7165,
+            "completion_tokens": 203,
+            "prompt_tokens_details": {
+              "cached_tokens": 6656,
+              "text_tokens": 6962
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 32
+            }
+          },
+          "action": "result = ui.act(\"select\", \"priority\", \"high\")"
+        },
+        {
+          "event": "localControl",
+          "line": "select priority from current item urgency"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "save current item and confirm result",
+          "inputBytes": 31856,
+          "elapsedMs": 3019.6776669472456,
+          "usage": {
+            "prompt_tokens": 6989,
+            "total_tokens": 7166,
+            "completion_tokens": 177,
+            "prompt_tokens_details": {
+              "cached_tokens": 6656,
+              "text_tokens": 6989
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 33
+            }
+          },
+          "action": "result = ui.act(\"click\", \"save\")"
+        },
+        {
+          "event": "localControl",
+          "line": "save current item and confirm result"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "for each item in items:",
+          "inputBytes": 32139,
+          "elapsedMs": 3177.807167172432,
+          "usage": {
+            "prompt_tokens": 7056,
+            "total_tokens": 7289,
+            "completion_tokens": 233,
+            "prompt_tokens_details": {
+              "cached_tokens": 6656,
+              "text_tokens": 7056
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 41
+            }
+          },
+          "action": "item = ui.next_item()"
+        },
+        {
+          "event": "localControl",
+          "line": "for each item in items:"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "if item is enabled:",
+          "inputBytes": 32059,
+          "elapsedMs": 3761.4949592389166,
+          "usage": {
+            "prompt_tokens": 7029,
+            "total_tokens": 7283,
+            "completion_tokens": 254,
+            "prompt_tokens_details": {
+              "cached_tokens": 6656,
+              "text_tokens": 7029
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 52
+            }
+          },
+          "action": "judge = item['enabled']"
+        },
+        {
+          "event": "localControl",
+          "line": "if item is enabled:"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "open current item in browser",
+          "inputBytes": 31914,
+          "elapsedMs": 3167.93862497434,
+          "usage": {
+            "prompt_tokens": 7005,
+            "total_tokens": 7249,
+            "completion_tokens": 244,
+            "prompt_tokens_details": {
+              "cached_tokens": 6656,
+              "text_tokens": 7005
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 38
+            }
+          },
+          "action": "result = ui.act(\"click\", \"open-T002\")"
+        },
+        {
+          "event": "localControl",
+          "line": "open current item in browser"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "fill current item owner",
+          "inputBytes": 31958,
+          "elapsedMs": 4094.886291772127,
+          "usage": {
+            "prompt_tokens": 7016,
+            "total_tokens": 7227,
+            "completion_tokens": 211,
+            "prompt_tokens_details": {
+              "cached_tokens": 6656,
+              "text_tokens": 7016
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 27
+            }
+          },
+          "action": "result = ui.act(\"fill\", \"owner\", \"王同学\")"
+        },
+        {
+          "event": "localControl",
+          "line": "fill current item owner"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "select priority from current item urgency",
+          "inputBytes": 32120,
+          "elapsedMs": 3555.818208027631,
+          "usage": {
+            "prompt_tokens": 7048,
+            "total_tokens": 7240,
+            "completion_tokens": 192,
+            "prompt_tokens_details": {
+              "cached_tokens": 6656,
+              "text_tokens": 7048
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 31
+            }
+          },
+          "action": "result = ui.act(\"select\", \"priority\", \"normal\")"
+        },
+        {
+          "event": "localControl",
+          "line": "select priority from current item urgency"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "save current item and confirm result",
+          "inputBytes": 32223,
+          "elapsedMs": 4303.427875041962,
+          "usage": {
+            "prompt_tokens": 7072,
+            "total_tokens": 7305,
+            "completion_tokens": 233,
+            "prompt_tokens_details": {
+              "cached_tokens": 6656,
+              "text_tokens": 7072
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 37
+            }
+          },
+          "action": "result = ui.act(\"click\", \"save\")"
+        },
+        {
+          "event": "localControl",
+          "line": "save current item and confirm result"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "for each item in items:",
+          "inputBytes": 32338,
+          "elapsedMs": 3159.6746668219566,
+          "usage": {
+            "prompt_tokens": 7109,
+            "total_tokens": 7336,
+            "completion_tokens": 227,
+            "prompt_tokens_details": {
+              "cached_tokens": 6912,
+              "text_tokens": 7109
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 51
+            }
+          },
+          "action": "item = ui.next_item()"
+        },
+        {
+          "event": "localControl",
+          "line": "for each item in items:"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "if item is enabled:",
+          "inputBytes": 32107,
+          "elapsedMs": 3125.6627500988543,
+          "usage": {
+            "prompt_tokens": 7045,
+            "total_tokens": 7290,
+            "completion_tokens": 245,
+            "prompt_tokens_details": {
+              "cached_tokens": 6656,
+              "text_tokens": 7045
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 70
+            }
+          },
+          "action": "judge = item['enabled']"
+        },
+        {
+          "event": "localControl",
+          "line": "if item is enabled:"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "open current item in browser",
+          "inputBytes": 31962,
+          "elapsedMs": 3169.4476660341024,
+          "usage": {
+            "prompt_tokens": 7021,
+            "total_tokens": 7257,
+            "completion_tokens": 236,
+            "prompt_tokens_details": {
+              "cached_tokens": 6656,
+              "text_tokens": 7021
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 38
+            }
+          },
+          "action": "result = ui.act(\"click\", \"open-T003\")"
+        },
+        {
+          "event": "localControl",
+          "line": "open current item in browser"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "fill current item owner",
+          "inputBytes": 32002,
+          "elapsedMs": 3221.228832844645,
+          "usage": {
+            "prompt_tokens": 7032,
+            "total_tokens": 7264,
+            "completion_tokens": 232,
+            "prompt_tokens_details": {
+              "cached_tokens": 6656,
+              "text_tokens": 7032
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 12
+            }
+          },
+          "action": "result = ui.act(\"fill\", \"owner\", \"潘同学\")"
+        },
+        {
+          "event": "localControl",
+          "line": "fill current item owner"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "select priority from current item urgency",
+          "inputBytes": 32166,
+          "elapsedMs": 3308.429957833141,
+          "usage": {
+            "prompt_tokens": 7064,
+            "total_tokens": 7292,
+            "completion_tokens": 228,
+            "prompt_tokens_details": {
+              "cached_tokens": 6656,
+              "text_tokens": 7064
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 34
+            }
+          },
+          "action": "result = ui.act(\"select\", \"priority\", \"normal\")"
+        },
+        {
+          "event": "localControl",
+          "line": "select priority from current item urgency"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "save current item and confirm result",
+          "inputBytes": 32267,
+          "elapsedMs": 2855.890708975494,
+          "usage": {
+            "prompt_tokens": 7088,
+            "total_tokens": 7295,
+            "completion_tokens": 207,
+            "prompt_tokens_details": {
+              "cached_tokens": 6656,
+              "text_tokens": 7088
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 33
+            }
+          },
+          "action": "result = ui.act(\"click\", \"save\")"
+        },
+        {
+          "event": "localControl",
+          "line": "save current item and confirm result"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "for each item in items:",
+          "inputBytes": 32382,
+          "elapsedMs": 3645.45666705817,
+          "usage": {
+            "prompt_tokens": 7125,
+            "total_tokens": 7376,
+            "completion_tokens": 251,
+            "prompt_tokens_details": {
+              "cached_tokens": 6912,
+              "text_tokens": 7125
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 49
+            }
+          },
+          "action": "item = ui.next_item()"
+        },
+        {
+          "event": "localControl",
+          "line": "for each item in items:"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "if item is enabled:",
+          "inputBytes": 32150,
+          "elapsedMs": 4045.2529583126307,
+          "usage": {
+            "prompt_tokens": 7061,
+            "total_tokens": 7308,
+            "completion_tokens": 247,
+            "prompt_tokens_details": {
+              "cached_tokens": 6656,
+              "text_tokens": 7061
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 52
+            }
+          },
+          "action": "judge = item['enabled']"
+        },
+        {
+          "event": "localControl",
+          "line": "if item is enabled:"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "open current item in browser",
+          "inputBytes": 32005,
+          "elapsedMs": 3166.176666971296,
+          "usage": {
+            "prompt_tokens": 7037,
+            "total_tokens": 7288,
+            "completion_tokens": 251,
+            "prompt_tokens_details": {
+              "cached_tokens": 6656,
+              "text_tokens": 7037
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 47
+            }
+          },
+          "action": "result = ui.act(\"click\", \"open-T004\")"
+        },
+        {
+          "event": "localControl",
+          "line": "open current item in browser"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "fill current item owner",
+          "inputBytes": 32045,
+          "elapsedMs": 2842.8191249258816,
+          "usage": {
+            "prompt_tokens": 7048,
+            "total_tokens": 7245,
+            "completion_tokens": 197,
+            "prompt_tokens_details": {
+              "cached_tokens": 6656,
+              "text_tokens": 7048
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 25
+            }
+          },
+          "action": "result = ui.act(\"fill\", \"owner\", \"尹同学\")"
+        },
+        {
+          "event": "localControl",
+          "line": "fill current item owner"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "select priority from current item urgency",
+          "inputBytes": 32209,
+          "elapsedMs": 3065.5138748697937,
+          "usage": {
+            "prompt_tokens": 7080,
+            "total_tokens": 7271,
+            "completion_tokens": 191,
+            "prompt_tokens_details": {
+              "cached_tokens": 6656,
+              "text_tokens": 7080
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 31
+            }
+          },
+          "action": "result = ui.act(\"select\", \"priority\", \"high\")"
+        },
+        {
+          "event": "localControl",
+          "line": "select priority from current item urgency"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "save current item and confirm result",
+          "inputBytes": 32304,
+          "elapsedMs": 4114.996499847621,
+          "usage": {
+            "prompt_tokens": 7104,
+            "total_tokens": 7332,
+            "completion_tokens": 228,
+            "prompt_tokens_details": {
+              "cached_tokens": 6656,
+              "text_tokens": 7104
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 38
+            }
+          },
+          "action": "result = ui.act(\"click\", \"save\")"
+        },
+        {
+          "event": "localControl",
+          "line": "save current item and confirm result"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "for each item in items:",
+          "inputBytes": 32421,
+          "elapsedMs": 4144.477957859635,
+          "usage": {
+            "prompt_tokens": 7141,
+            "total_tokens": 7414,
+            "completion_tokens": 273,
+            "prompt_tokens_details": {
+              "cached_tokens": 6912,
+              "text_tokens": 7141
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 75
+            }
+          },
+          "action": "item = ui.next_item()"
+        },
+        {
+          "event": "localControl",
+          "line": "for each item in items:"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "if item is enabled:",
+          "inputBytes": 32192,
+          "elapsedMs": 3377.760333009064,
+          "usage": {
+            "prompt_tokens": 7077,
+            "total_tokens": 7322,
+            "completion_tokens": 245,
+            "prompt_tokens_details": {
+              "cached_tokens": 6656,
+              "text_tokens": 7077
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 44
+            }
+          },
+          "action": "judge = item['enabled']"
+        },
+        {
+          "event": "localControl",
+          "line": "if item is enabled:"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "for each item in items:",
+          "inputBytes": 32407,
+          "elapsedMs": 3159.1554167680442,
+          "usage": {
+            "prompt_tokens": 7139,
+            "total_tokens": 7380,
+            "completion_tokens": 241,
+            "prompt_tokens_details": {
+              "cached_tokens": 6912,
+              "text_tokens": 7139
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 53
+            }
+          },
+          "action": "item = ui.next_item()"
+        },
+        {
+          "event": "localControl",
+          "line": "for each item in items:"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "if item is enabled:",
+          "inputBytes": 32192,
+          "elapsedMs": 4620.476417243481,
+          "usage": {
+            "prompt_tokens": 7077,
+            "total_tokens": 7393,
+            "completion_tokens": 316,
+            "prompt_tokens_details": {
+              "cached_tokens": 6656,
+              "text_tokens": 7077
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 97
+            }
+          },
+          "action": "judge = item['enabled']"
+        },
+        {
+          "event": "localControl",
+          "line": "if item is enabled:"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "open current item in browser",
+          "inputBytes": 32046,
+          "elapsedMs": 2948.509041685611,
+          "usage": {
+            "prompt_tokens": 7053,
+            "total_tokens": 7277,
+            "completion_tokens": 224,
+            "prompt_tokens_details": {
+              "cached_tokens": 6656,
+              "text_tokens": 7053
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 39
+            }
+          },
+          "action": "result = ui.act(\"click\", \"open-T006\")"
+        },
+        {
+          "event": "localControl",
+          "line": "open current item in browser"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "fill current item owner",
+          "inputBytes": 32090,
+          "elapsedMs": 3049.8188752681017,
+          "usage": {
+            "prompt_tokens": 7064,
+            "total_tokens": 7252,
+            "completion_tokens": 188,
+            "prompt_tokens_details": {
+              "cached_tokens": 6656,
+              "text_tokens": 7064
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 24
+            }
+          },
+          "action": "result = ui.act(\"fill\", \"owner\", \"潘同学\")"
+        },
+        {
+          "event": "localControl",
+          "line": "fill current item owner"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "select priority from current item urgency",
+          "inputBytes": 32252,
+          "elapsedMs": 2710.705707781017,
+          "usage": {
+            "prompt_tokens": 7096,
+            "total_tokens": 7295,
+            "completion_tokens": 199,
+            "prompt_tokens_details": {
+              "cached_tokens": 6656,
+              "text_tokens": 7096
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 29
+            }
+          },
+          "action": "result = ui.act(\"select\", \"priority\", \"normal\")"
+        },
+        {
+          "event": "localControl",
+          "line": "select priority from current item urgency"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "save current item and confirm result",
+          "inputBytes": 32355,
+          "elapsedMs": 3270.847875159234,
+          "usage": {
+            "prompt_tokens": 7120,
+            "total_tokens": 7351,
+            "completion_tokens": 231,
+            "prompt_tokens_details": {
+              "cached_tokens": 6912,
+              "text_tokens": 7120
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 22
+            }
+          },
+          "action": "result = ui.act(\"click\", \"save\")"
+        },
+        {
+          "event": "localControl",
+          "line": "save current item and confirm result"
+        },
+        {
+          "event": "query",
+          "mode": "CodeGeneration",
+          "line": "for each item in items:",
+          "inputBytes": 32470,
+          "elapsedMs": 2792.721041943878,
+          "usage": {
+            "prompt_tokens": 7157,
+            "total_tokens": 7361,
+            "completion_tokens": 204,
+            "prompt_tokens_details": {
+              "cached_tokens": 6912,
+              "text_tokens": 7157
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 47
+            }
+          },
+          "action": "item = ui.next_item()"
+        },
+        {
+          "event": "localControl",
+          "line": "for each item in items:"
+        }
+      ],
+      "upstreamCommit": "ef5e2998ac2defa86e0dc4c13e7e00d595e1e7cf",
+      "count": 6,
+      "repeat": 1,
+      "actions": 20,
+      "passed": true,
+      "completed": 5,
+      "totalWallMs": 115410.51649999991,
+      "modelCalls": 33,
+      "usageKnown": true,
+      "inputTokens": 230860,
+      "outputTokens": 7533,
+      "actionQueries": 33,
+      "controlQueries": 0,
+      "records": {
+        "T001": {
+          "id": "T001",
+          "owner": "尹同学",
+          "priority": "high",
+          "commits": 1
+        },
+        "T002": {
+          "id": "T002",
+          "owner": "王同学",
+          "priority": "normal",
+          "commits": 1
+        },
+        "T003": {
+          "id": "T003",
+          "owner": "潘同学",
+          "priority": "normal",
+          "commits": 1
+        },
+        "T004": {
+          "id": "T004",
+          "owner": "尹同学",
+          "priority": "high",
+          "commits": 1
+        },
+        "T006": {
+          "id": "T006",
+          "owner": "潘同学",
+          "priority": "normal",
+          "commits": 1
+        }
+      }
+    }
+  ],
+  "environment": {
+    "node": "v26.13.1",
+    "platform": "darwin",
+    "arch": "arm64",
+    "cpu": "Apple M5",
+    "playwright": "1.62.1"
+  },
+  "sourceHashes": {
+    "official/runner.py": "749d64634998c075a66faf8ed720b3cf03bb900115eb8612e27547824ccee16c",
+    "tests/official-comparison.mjs": "4eac7e4a81e8a309d7190b234d1c4991894ecc52ac7dc9a23c4e9d4936d88762",
+    "src/browser.mjs": "6b6578f5be93ed684fb301dcd4df4e11df2e6bf1c5f45050489710c4dbbfee3f"
+  }
+}
